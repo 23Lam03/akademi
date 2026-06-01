@@ -1,0 +1,291 @@
+.container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tableWrapper {
+  background: var(--bg-secondary, #fff);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table thead {
+  background: var(--bg-tertiary, #f8f9fa);
+}
+
+.table th {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-secondary, #6b7280);
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+  white-space: nowrap;
+}
+
+.table th.sortable {
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.table th.sortable:hover {
+  color: var(--text-primary, #1f2937);
+}
+
+.table th svg {
+  opacity: 0.5;
+}
+
+.table th.sortable:hover svg {
+  opacity: 1;
+}
+
+.table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+  color: var(--text-primary, #1f2937);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.row {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.row:hover {
+  background: var(--bg-hover, #f3f4f6);
+}
+
+.nameCell {
+  max-width: 200px;
+}
+
+.clubName {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Type badges */
+.typeAcademic {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.typeTech {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.typeSports {
+  background: #fed7aa;
+  color: #c2410c;
+}
+
+.typeArts {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+/* Status badges */
+.statusActive {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.statusInactive {
+  background: #e5e7eb;
+  color: #6b7280;
+}
+
+.memberCell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 100px;
+}
+
+.progressBar {
+  height: 6px;
+  background: var(--bg-tertiary, #e5e7eb);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--color-primary, #3b82f6);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.memberCount {
+  font-size: 12px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.scheduleCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.meetingTime {
+  font-size: 12px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary, #6b7280);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.actionBtn:hover {
+  background: var(--bg-tertiary, #f3f4f6);
+  color: var(--text-primary, #1f2937);
+}
+
+.deleteBtn:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.joinBtn:hover {
+  background: #d1fae5;
+  color: #047857;
+}
+
+/* Skeleton loading */
+.skeleton {
+  padding: 16px;
+}
+
+.skeletonRow {
+  display: flex;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+}
+
+.skeletonCell {
+  flex: 1;
+  height: 24px;
+  background: linear-gradient(90deg, var(--bg-tertiary, #e5e7eb) 25%, var(--bg-secondary, #fff) 50%, var(--bg-tertiary, #e5e7eb) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Empty state */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.emptyState svg {
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.emptyState p {
+  font-size: 16px;
+}
+
+/* Dark mode */
+[data-theme="dark"] .tableWrapper {
+  background: var(--bg-secondary, #1f2937);
+}
+
+[data-theme="dark"] .table thead {
+  background: var(--bg-tertiary, #374151);
+}
+
+[data-theme="dark"] .table th {
+  color: var(--text-secondary, #9ca3af);
+  border-bottom-color: var(--border-color, #374151);
+}
+
+[data-theme="dark"] .table td {
+  color: var(--text-primary, #f3f4f6);
+  border-bottom-color: var(--border-color, #374151);
+}
+
+[data-theme="dark"] .row:hover {
+  background: var(--bg-hover, #374151);
+}
+
+[data-theme="dark"] .actionBtn:hover {
+  background: var(--bg-tertiary, #374151);
+}
+
+[data-theme="dark"] .typeAcademic { background: #064e3b; color: #6ee7b7; }
+[data-theme="dark"] .typeTech { background: #1e3a5f; color: #93c5fd; }
+[data-theme="dark"] .typeSports { background: #7c2d12; color: #fdba74; }
+[data-theme="dark"] .typeArts { background: #2e1065; color: #c4b5fd; }
+[data-theme="dark"] .statusActive { background: #064e3b; color: #6ee7b7; }
+[data-theme="dark"] .statusInactive { background: #374151; color: #9ca3af; }
+[data-theme="dark"] .progressBar { background: var(--bg-tertiary, #374151); }
+[data-theme="dark"] .skeletonCell {
+  background: linear-gradient(90deg, var(--bg-tertiary, #374151) 25%, var(--bg-secondary, #1f2937) 50%, var(--bg-tertiary, #374151) 75%);
+}
+[data-theme="dark"] .deleteBtn:hover { background: #7f1d1d; }
+[data-theme="dark"] .joinBtn:hover { background: #064e3b; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .table { font-size: 13px; }
+  .table th, .table td { padding: 10px 12px; }
+}
+
+@media (max-width: 768px) {
+  .tableWrapper { border-radius: 8px; }
+  .table th, .table td { padding: 8px 10px; }
+  .actions { flex-direction: column; gap: 2px; }
+  .actionBtn { width: 28px; height: 28px; }
+}

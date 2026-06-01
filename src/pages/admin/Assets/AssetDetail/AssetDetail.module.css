@@ -1,0 +1,7 @@
+.page { padding: var(--space-6); }
+.title { font-size: var(--text-2xl); font-weight: var(--font-bold); color: var(--text-primary); margin: 0 0 var(--space-6); }
+.detail { display: flex; flex-direction: column; gap: var(--space-4); }
+.row { display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--border-color); }
+.row:last-child { border-bottom: none; }
+.label { font-size: var(--text-sm); color: var(--text-muted); }
+.value { font-size: var(--text-sm); font-weight: var(--font-medium); color: var(--text-primary); }

@@ -1,0 +1,317 @@
+.container {
+  background: var(--card-bg, #ffffff);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.studentInfo {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color, #E5E7EB);
+}
+
+.studentName {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0 0 4px 0;
+}
+
+.studentClass {
+  font-size: 13px;
+  color: var(--text-secondary, #6B7280);
+}
+
+.statusSection {
+  margin-bottom: 20px;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.statusBadge svg {
+  width: 18px;
+  height: 18px;
+}
+
+.amountSection {
+  margin-bottom: 20px;
+}
+
+.amountRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-color, #E5E7EB);
+}
+
+.amountRow:last-child {
+  border-bottom: none;
+}
+
+.amountLabel {
+  font-size: 14px;
+  color: var(--text-secondary, #6B7280);
+}
+
+.amountValue {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+}
+
+.amountValue.paid {
+  color: #059669;
+}
+
+.amountValue.debt {
+  color: #DC2626;
+}
+
+.progressSection {
+  margin-bottom: 20px;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: var(--text-secondary, #6B7280);
+}
+
+.progressPercent {
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+}
+
+.progressBar {
+  height: 8px;
+  background: var(--bg-secondary, #E5E7EB);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.dueDateSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: var(--bg-secondary, #F9FAFB);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.dueDateSection svg {
+  color: var(--text-secondary, #6B7280);
+  flex-shrink: 0;
+}
+
+.dueDateSection.overdue {
+  background: #FEF2F2;
+}
+
+.dueDateSection.overdue svg {
+  color: #DC2626;
+}
+
+.dueDateSection.dueSoon {
+  background: #FFFBEB;
+}
+
+.dueDateSection.dueSoon svg {
+  color: #F59E0B;
+}
+
+.dueDateContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dueDateLabel {
+  font-size: 12px;
+  color: var(--text-secondary, #6B7280);
+}
+
+.dueDateValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+}
+
+.dueDaysCount {
+  font-size: 13px;
+  font-weight: 500;
+  color: #F59E0B;
+}
+
+.overdueLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: #DC2626;
+}
+
+.benefitsSection {
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color, #E5E7EB);
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary, #6B7280);
+  margin: 0 0 12px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.benefitItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-color, #E5E7EB);
+}
+
+.benefitItem:last-child {
+  border-bottom: none;
+}
+
+.benefitItem svg {
+  color: #F59E0B;
+  flex-shrink: 0;
+}
+
+.benefitName {
+  flex: 1;
+  font-size: 14px;
+  color: var(--text-primary, #111827);
+}
+
+.benefitValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: #059669;
+}
+
+/* Empty State */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.emptyState svg {
+  color: var(--text-secondary, #D1D5DB);
+  margin-bottom: 16px;
+}
+
+.emptyState h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary, #374151);
+  margin: 0 0 8px 0;
+}
+
+.emptyState p {
+  font-size: 14px;
+  color: var(--text-secondary, #6B7280);
+  margin: 0;
+}
+
+/* Dark mode */
+[data-theme="dark"] .container {
+  background: var(--card-bg, #1f2937);
+}
+
+[data-theme="dark"] .studentName {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .amountLabel {
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .amountValue {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .progressHeader {
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .progressPercent {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .progressBar {
+  background: var(--bg-secondary, #374151);
+}
+
+[data-theme="dark"] .dueDateSection {
+  background: var(--bg-secondary, #374151);
+}
+
+[data-theme="dark"] .dueDateSection svg {
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .dueDateLabel {
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .dueDateValue {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .sectionTitle {
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .benefitName {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .studentInfo {
+  border-color: var(--border-color, #4B5563);
+}
+
+[data-theme="dark"] .amountRow {
+  border-color: var(--border-color, #4B5563);
+}
+
+[data-theme="dark"] .benefitItem {
+  border-color: var(--border-color, #4B5563);
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 16px;
+  }
+
+  .statusBadge {
+    width: 100%;
+    justify-content: center;
+  }
+}

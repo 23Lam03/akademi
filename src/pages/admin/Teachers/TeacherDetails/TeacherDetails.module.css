@@ -1,0 +1,293 @@
+.teacherDetails {
+  animation: fadeIn var(--transition-base) ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header {
+  margin-bottom: var(--space-6);
+}
+
+.headerCard {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.avatarSection {
+  flex-shrink: 0;
+}
+
+.avatarPlaceholder {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatarInitials {
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+}
+
+.headerInfo {
+  flex: 1;
+  min-width: 250px;
+}
+
+.headerTop {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.teacherName {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.headerMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 12px;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.metaLabel {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.metaValue {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.headerActions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.headerActions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tabNavigation {
+  margin-bottom: var(--space-6);
+}
+
+.tabList {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+  scrollbar-width: thin;
+}
+
+.tabList::-webkit-scrollbar {
+  height: 4px;
+}
+
+.tabList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tabList::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+.tabButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.tabButton:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.tabButton.active {
+  background: var(--color-primary);
+  color: white;
+}
+
+.tabButton svg {
+  flex-shrink: 0;
+}
+
+.tabContent {
+  min-height: 400px;
+}
+
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+}
+
+.notFoundIcon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--bg-hover);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  color: var(--text-muted);
+}
+
+.notFound h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 8px 0;
+}
+
+.notFound p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0 0 24px 0;
+}
+
+@media (max-width: 992px) {
+  .headerCard {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .avatarSection {
+    margin-bottom: 8px;
+  }
+
+  .headerTop {
+    justify-content: center;
+  }
+
+  .headerMeta {
+    justify-content: center;
+  }
+
+  .headerActions {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .headerCard {
+    padding: 20px;
+  }
+
+  .avatarPlaceholder {
+    width: 80px;
+    height: 80px;
+  }
+
+  .avatarInitials {
+    font-size: 28px;
+  }
+
+  .teacherName {
+    font-size: 20px;
+  }
+
+  .headerMeta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .tabList {
+    gap: 4px;
+  }
+
+  .tabButton {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .tabButton svg {
+    display: none;
+  }
+}
+
+[data-theme="dark"] .headerCard {
+  background: var(--dark-bg-surface);
+}
+
+[data-theme="dark"] .teacherName,
+[data-theme="dark"] .metaValue,
+[data-theme="dark"] .notFound h2 {
+  color: var(--dark-text-primary);
+}
+
+[data-theme="dark"] .metaLabel,
+[data-theme="dark"] .notFound p {
+  color: var(--dark-text-secondary);
+}
+
+[data-theme="dark"] .tabList {
+  border-color: var(--dark-border-color);
+}
+
+[data-theme="dark"] .tabButton:hover {
+  background: var(--dark-bg-hover);
+  color: var(--dark-text-primary);
+}
+
+[data-theme="dark"] .notFoundIcon {
+  background: var(--dark-bg-hover);
+  color: var(--dark-text-muted);
+}
+
+[data-theme="dark"] .tabList::-webkit-scrollbar-thumb {
+  background: var(--dark-border-color);
+}

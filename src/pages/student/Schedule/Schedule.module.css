@@ -1,0 +1,156 @@
+.schedule {
+  display: flex;
+  flex-direction: column;
+}
+
+.scheduleCard {
+  overflow: hidden;
+}
+
+.scheduleInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.weekLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.scheduleTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.scheduleTable th,
+.scheduleTable td {
+  border: 1px solid var(--bg-tertiary);
+  padding: 0;
+}
+
+.periodHeader {
+  width: 100px;
+  background-color: var(--bg-surface);
+}
+
+.dayHeader {
+  text-align: center;
+  padding: var(--space-4);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  background-color: var(--bg-surface);
+  position: relative;
+}
+
+.dayHeader.today {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.todayDot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+  margin-left: var(--space-1);
+}
+
+.periodCell {
+  width: 100px;
+  background-color: var(--bg-surface);
+}
+
+.periodInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-2);
+}
+
+.periodNumber {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+}
+
+.periodTime {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.classCell {
+  min-height: 80px;
+  vertical-align: top;
+}
+
+.todayCell {
+  background-color: var(--color-primary-light);
+}
+
+.classItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2);
+  border-left: 4px solid;
+  margin: var(--space-1);
+  border-radius: var(--radius-sm);
+  background-color: var(--text-inverse);
+}
+
+.subject {
+  font-weight: var(--font-semibold);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+}
+
+.teacher {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.room {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+.emptySlot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  color: var(--text-secondary);
+  font-size: var(--text-lg);
+}
+
+@media (max-width: 768px) {
+  .scheduleTable {
+    font-size: var(--text-sm);
+  }
+
+  .periodNumber {
+    font-size: var(--text-base);
+  }
+
+  .periodTime {
+    font-size: 10px;
+  }
+
+  .subject {
+    font-size: var(--text-xs);
+  }
+
+  .teacher,
+  .room {
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,435 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.backBtn:hover {
+  background: var(--bg-secondary);
+}
+
+.headerActions {
+  display: flex;
+  gap: 8px;
+}
+
+.maintenanceBtn,
+.editBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.maintenanceBtn {
+  background: #FFFBEB;
+  color: #D97706;
+}
+
+.maintenanceBtn:hover {
+  background: #FEF3C7;
+}
+
+.editBtn {
+  background: var(--primary-color);
+  color: white;
+}
+
+.editBtn:hover {
+  background: var(--primary-hover);
+}
+
+.deleteBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.deleteBtn:hover {
+  background: #FEF2F2;
+  border-color: #DC2626;
+  color: #DC2626;
+}
+
+/* Content */
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Cards */
+.card {
+  background: var(--bg-primary);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.assetName {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+}
+
+.assetCode {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-family: monospace;
+}
+
+.badges {
+  display: flex;
+  gap: 8px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.statusInUse {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.statusAvailable {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.statusMaintenance {
+  background: #FFFBEB;
+  color: #D97706;
+}
+
+.statusBroken {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+.statusDisposed {
+  background: #F3F4F6;
+  color: #6B7280;
+}
+
+.conditionGood {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.conditionFair {
+  background: #FFFBEB;
+  color: #D97706;
+}
+
+.conditionPoor {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+.description {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 16px 0;
+}
+
+/* Info Grid */
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 640px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.infoLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.infoValue {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.infoValue.highlight {
+  font-size: 18px;
+  color: var(--primary-color);
+}
+
+/* Assigned Info */
+.assignedInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.assignedItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+}
+
+.assignedLabel {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.assignedValue {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* Timeline */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.timelineItem {
+  display: flex;
+  gap: 12px;
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.timelineItem:last-child {
+  padding-bottom: 0;
+}
+
+.timelineItem:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 16px;
+  bottom: 0;
+  width: 2px;
+  background: var(--border-color);
+}
+
+.timelineDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.timelineContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.timelineDate {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.timelineAction {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.timelineUser {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.noHistory {
+  font-size: 14px;
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 20px;
+}
+
+/* System Info */
+.systemInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.systemItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.systemItem:last-child {
+  border-bottom: none;
+}
+
+.systemLabel {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.systemValue {
+  font-size: 13px;
+  color: var(--text-primary);
+  font-family: monospace;
+}
+
+/* Main Info */
+.mainInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sideInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Dark mode */
+[data-theme="dark"] .card {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .statusInUse,
+[data-theme="dark"] .conditionGood {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34D399;
+}
+
+[data-theme="dark"] .statusAvailable {
+  background: rgba(37, 99, 235, 0.15);
+  color: #60A5FA;
+}
+
+[data-theme="dark"] .statusMaintenance {
+  background: rgba(217, 119, 6, 0.15);
+  color: #FBBF24;
+}
+
+[data-theme="dark"] .statusBroken,
+[data-theme="dark"] .conditionPoor {
+  background: rgba(220, 38, 38, 0.15);
+  color: #F87171;
+}
+
+[data-theme="dark"] .statusDisposed {
+  background: rgba(107, 114, 128, 0.15);
+  color: #9CA3AF;
+}
+
+[data-theme="dark"] .conditionFair {
+  background: rgba(217, 119, 6, 0.15);
+  color: #FBBF24;
+}
+
+[data-theme="dark"] .maintenanceBtn {
+  background: rgba(217, 119, 6, 0.15);
+  color: #FBBF24;
+}
+
+[data-theme="dark"] .maintenanceBtn:hover {
+  background: rgba(217, 119, 6, 0.25);
+}
+
+[data-theme="dark"] .deleteBtn:hover {
+  background: rgba(220, 38, 38, 0.15);
+  color: #F87171;
+}
+
+[data-theme="dark"] .assignedItem,
+[data-theme="dark"] .timelineItem:not(:last-child)::before {
+  background: var(--bg-tertiary);
+}

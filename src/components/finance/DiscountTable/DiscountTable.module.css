@@ -1,0 +1,254 @@
+.container {
+  background: var(--card-bg, #ffffff);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.table th,
+.table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color, #E5E7EB);
+}
+
+.table th {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary, #6B7280);
+  background: var(--bg-secondary, #F9FAFB);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.table th:hover {
+  background: var(--bg-hover, #F3F4F6);
+}
+
+.table td {
+  font-size: 14px;
+  color: var(--text-primary, #111827);
+}
+
+.table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.table tbody tr:hover {
+  background: var(--bg-hover, #F9FAFB);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.thContent {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.discountName {
+  font-weight: 500;
+}
+
+.typeCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.typeIcon {
+  display: flex;
+  align-items: center;
+}
+
+.value {
+  font-weight: 600;
+  color: #059669;
+}
+
+.studentName {
+  font-weight: 500;
+}
+
+.academicYear {
+  color: var(--text-secondary, #6B7280);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.success {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.info {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.danger {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+.default {
+  background: var(--bg-secondary, #F3F4F6);
+  color: var(--text-secondary, #6B7280);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  color: var(--text-secondary, #6B7280);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.actionBtn:hover {
+  background: var(--bg-secondary, #F3F4F6);
+  color: #8B5CF6;
+}
+
+.deleteBtn:hover {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+/* Empty State */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.emptyState svg {
+  color: var(--text-secondary, #D1D5DB);
+  margin-bottom: 16px;
+}
+
+.emptyState h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary, #374151);
+  margin: 0 0 8px 0;
+}
+
+.emptyState p {
+  font-size: 14px;
+  color: var(--text-secondary, #6B7280);
+  margin: 0;
+}
+
+/* Loading Skeleton */
+.skeleton {
+  padding: 16px;
+}
+
+.skeletonRow {
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-color, #E5E7EB);
+}
+
+.skeletonCell {
+  height: 20px;
+  background: linear-gradient(90deg, var(--bg-secondary, #F3F4F6) 25%, var(--bg-hover, #E5E7EB) 50%, var(--bg-secondary, #F3F4F6) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Dark mode */
+[data-theme="dark"] .container {
+  background: var(--card-bg, #1f2937);
+}
+
+[data-theme="dark"] .table th {
+  background: var(--bg-secondary, #374151);
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .table th:hover {
+  background: var(--bg-hover, #4B5563);
+}
+
+[data-theme="dark"] .table td {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background: var(--bg-hover, #374151);
+}
+
+[data-theme="dark"] .success {
+  background: rgba(16, 185, 129, 0.2);
+  color: #34D399;
+}
+
+[data-theme="dark"] .info {
+  background: rgba(37, 99, 235, 0.2);
+  color: #60A5FA;
+}
+
+[data-theme="dark"] .actionBtn:hover {
+  background: var(--bg-secondary, #374151);
+}
+
+[data-theme="dark"] .deleteBtn:hover {
+  background: rgba(220, 38, 38, 0.2);
+}
+
+[data-theme="dark"] .skeletonCell {
+  background: linear-gradient(90deg, var(--bg-secondary, #374151) 25%, var(--bg-hover, #4B5563) 50%, var(--bg-secondary, #374151) 75%);
+  background-size: 200% 100%;
+}
+
+@media (max-width: 768px) {
+  .table th,
+  .table td {
+    padding: 10px 12px;
+  }
+}

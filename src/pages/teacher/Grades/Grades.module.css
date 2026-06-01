@@ -1,0 +1,128 @@
+.filterCard {
+  margin-bottom: var(--spacing-lg);
+}
+
+.filterBody {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-xl);
+  flex-wrap: wrap;
+}
+
+.filterGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xl);
+  flex-wrap: wrap;
+}
+
+.filterItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.filterLabel {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.filterSelect {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family);
+  background-color: var(--color-white);
+  color: var(--text-primary);
+  cursor: pointer;
+  min-width: 140px;
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+[data-theme="dark"] .filterSelect {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-color);
+}
+
+.filterSelect:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.filterInfo {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.filterInfo strong {
+  color: var(--color-primary);
+}
+
+.tableCard {
+  overflow: hidden;
+}
+
+.studentName {
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+}
+
+.scoreInput {
+  width: 70px;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family);
+  text-align: center;
+  color: var(--text-primary);
+  background-color: var(--color-white);
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+[data-theme="dark"] .scoreInput {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-color);
+}
+
+.scoreInput:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.scoreInput::-webkit-inner-spin-button,
+.scoreInput::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.scoreInput[type=number] {
+  -moz-appearance: textfield;
+}
+
+.paginationWrapper {
+  padding: var(--spacing-lg) var(--spacing-xl);
+  border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .filterBody {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filterGroup {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filterSelect {
+    width: 100%;
+  }
+}

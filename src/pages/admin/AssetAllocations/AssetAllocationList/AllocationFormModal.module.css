@@ -1,0 +1,28 @@
+.form { display: flex; flex-direction: column; gap: 16px; }
+.formGroup { display: flex; flex-direction: column; gap: 6px; }
+.label { font-weight: 500; font-size: 14px; color: var(--text-primary); }
+.input, .select, .textarea {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 14px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+.textarea { resize: vertical; }
+.assetInfo {
+  background: var(--bg-surface);
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.infoRow { display: flex; justify-content: space-between; font-size: 13px; }
+.infoRow span:first-child { color: var(--text-secondary); }
+.infoRow span:last-child { font-weight: 500; }
+.formActions { display: flex; gap: 12px; justify-content: flex-end; padding-top: 8px; }
+[data-theme="dark"] .label { color: var(--text-primary); }
+[data-theme="dark"] .input, [data-theme="dark"] .select, [data-theme="dark"] .textarea { background: var(--bg-surface); border-color: var(--border-color); color: var(--text-primary); }
+[data-theme="dark"] .assetInfo { background: var(--bg-surface); }
+[data-theme="dark"] .infoRow span:first-child { color: var(--text-secondary); }

@@ -1,0 +1,281 @@
+.academicContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.statCard {
+  background: var(--bg-primary);
+}
+
+.statBody {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.statInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statLabel {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.statValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.chartsRow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.chartCard {
+  background: var(--bg-primary);
+}
+
+.chartCardFull {
+  background: var(--bg-primary);
+}
+
+.chartHeader {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.chartTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.chartBody {
+  padding: 20px;
+}
+
+.chartWrapper {
+  height: 250px;
+  position: relative;
+}
+
+.chartWrapperBar {
+  height: 400px;
+  position: relative;
+}
+
+.tableCard {
+  background: var(--bg-primary);
+}
+
+.tableHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tableTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.tableControls {
+  display: flex;
+  gap: 12px;
+}
+
+.semesterSelect {
+  min-width: 160px;
+}
+
+.tableBody {
+  padding: 0;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th,
+.table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table th {
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg-hover);
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.table tbody tr:hover {
+  background: var(--bg-hover);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.subjectCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.subjectName {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.semesterBadge {
+  font-size: 11px;
+  padding: 2px 6px;
+  background: var(--bg-hover);
+  border-radius: 4px;
+  color: var(--text-secondary);
+}
+
+.avgScore {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.emptyCell {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 40px 16px;
+}
+
+@media (max-width: 992px) {
+  .statsRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .statsRow .statCard:last-child {
+    grid-column: span 2;
+  }
+
+  .chartsRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .statsRow {
+    grid-template-columns: 1fr;
+  }
+
+  .statsRow .statCard:last-child {
+    grid-column: span 1;
+  }
+
+  .statBody {
+    padding: 16px;
+  }
+
+  .statValue {
+    font-size: 20px;
+  }
+
+  .tableHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tableControls {
+    width: 100%;
+  }
+
+  .semesterSelect {
+    width: 100%;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
+
+[data-theme="dark"] .statCard,
+[data-theme="dark"] .chartCard,
+[data-theme="dark"] .chartCardFull,
+[data-theme="dark"] .tableCard {
+  background: var(--dark-bg-primary);
+}
+
+[data-theme="dark"] .chartHeader,
+[data-theme="dark"] .tableHeader {
+  border-color: var(--dark-border-color);
+}
+
+[data-theme="dark"] .chartTitle,
+[data-theme="dark"] .tableTitle,
+[data-theme="dark"] .statValue,
+[data-theme="dark"] .subjectName,
+[data-theme="dark"] .avgScore {
+  color: var(--dark-text-primary);
+}
+
+[data-theme="dark"] .statLabel,
+[data-theme="dark"] .semesterBadge {
+  color: var(--dark-text-secondary);
+}
+
+[data-theme="dark"] .table th {
+  background: var(--dark-bg-hover);
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background: var(--dark-bg-hover);
+}
+
+[data-theme="dark"] .table th,
+[data-theme="dark"] .table td {
+  border-color: var(--dark-border-color);
+}
+
+[data-theme="dark"] .emptyCell {
+  color: var(--dark-text-muted);
+}

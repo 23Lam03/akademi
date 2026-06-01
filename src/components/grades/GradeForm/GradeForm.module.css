@@ -1,0 +1,251 @@
+.form {
+  width: 100%;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary, #111827);
+}
+
+[data-theme="dark"] .label {
+  color: var(--text-primary, #f9fafb);
+}
+
+.required {
+  color: #dc2626;
+}
+
+.error {
+  font-size: 12px;
+  color: #dc2626;
+  margin-top: 4px;
+}
+
+.inputError {
+  border-color: #dc2626 !important;
+}
+
+.scoresSection {
+  background: var(--bg-secondary, #f9fafb);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+[data-theme="dark"] .scoresSection {
+  background: var(--bg-secondary, #1f2937);
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0 0 16px 0;
+}
+
+[data-theme="dark"] .sectionTitle {
+  color: var(--text-primary, #f9fafb);
+}
+
+.scoresGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 16px;
+}
+
+.scoreGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.scoreLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary, #6b7280);
+}
+
+.scoreInput {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+  background: var(--card-bg, #ffffff);
+  color: var(--text-primary, #111827);
+  transition: border-color 0.15s ease;
+}
+
+[data-theme="dark"] .scoreInput {
+  background: var(--bg-secondary, #374151);
+  border-color: var(--border-color, #4b5563);
+  color: var(--text-primary, #f9fafb);
+}
+
+.scoreInput:focus {
+  outline: none;
+  border-color: var(--primary-color, #4f46e5);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.scoreInput:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.scoreInput::-webkit-outer-spin-button,
+.scoreInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.averageSection {
+  background: var(--bg-secondary, #f9fafb);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+}
+
+[data-theme="dark"] .averageSection {
+  background: var(--bg-secondary, #1f2937);
+}
+
+.averageInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary, #6b7280);
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+}
+
+[data-theme="dark"] .averageInfo {
+  border-bottom-color: var(--border-color, #374151);
+}
+
+.averageInfo svg {
+  flex-shrink: 0;
+}
+
+.averageResult {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.averageItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.averageLabel {
+  font-size: 14px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.averageValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary-color, #4f46e5);
+}
+
+.gradeBadge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.gradeA {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.gradeB {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.gradeC {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.gradeD {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.gradeF {
+  background: #fecaca;
+  color: #b91c1c;
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color, #e5e7eb);
+}
+
+[data-theme="dark"] .formActions {
+  border-top-color: var(--border-color, #374151);
+}
+
+@media (max-width: 1200px) {
+  .formGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .scoresGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .scoresGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .averageSection {
+    padding: 12px 16px;
+  }
+
+  .averageResult {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .formActions {
+    flex-direction: column;
+  }
+
+  .formActions button {
+    width: 100%;
+  }
+}

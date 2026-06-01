@@ -1,0 +1,339 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.backBtn:hover {
+  background: var(--bg-secondary);
+}
+
+.headerActions {
+  display: flex;
+  gap: 8px;
+}
+
+.maintenanceBtn,
+.editBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.maintenanceBtn {
+  background: #FFFBEB;
+  color: #D97706;
+}
+
+.maintenanceBtn:hover {
+  background: #FEF3C7;
+}
+
+.editBtn {
+  background: var(--primary-color);
+  color: white;
+}
+
+.editBtn:hover {
+  background: var(--primary-hover);
+}
+
+/* Content */
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Cards */
+.card {
+  background: var(--bg-primary);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.facilityName {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+}
+
+.roomCode {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-family: monospace;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 16px 0;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.statusAvailable {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.statusOccupied {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.statusMaintenance {
+  background: #FFFBEB;
+  color: #D97706;
+}
+
+.statusClosed {
+  background: #F3F4F6;
+  color: #6B7280;
+}
+
+.conditionGood {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.conditionFair {
+  background: #FFFBEB;
+  color: #D97706;
+}
+
+.conditionPoor {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+/* Info Grid */
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 640px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.infoLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.infoValue {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* Amenities */
+.amenitiesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.amenityBadge {
+  display: inline-block;
+  padding: 6px 12px;
+  background: var(--bg-secondary);
+  border-radius: 16px;
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+/* Equipment List */
+.equipmentList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.equipmentItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+}
+
+.equipmentInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.equipmentName {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.equipmentQuantity {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* Maintenance Info */
+.maintenanceInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.maintenanceItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+}
+
+.maintenanceLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.maintenanceValue {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.maintenanceValue.highlight {
+  color: var(--primary-color);
+}
+
+/* Main Info */
+.mainInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sideInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Dark mode */
+[data-theme="dark"] .card {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .statusAvailable,
+[data-theme="dark"] .conditionGood {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34D399;
+}
+
+[data-theme="dark"] .statusOccupied {
+  background: rgba(37, 99, 235, 0.15);
+  color: #60A5FA;
+}
+
+[data-theme="dark"] .statusMaintenance,
+[data-theme="dark"] .conditionFair {
+  background: rgba(217, 119, 6, 0.15);
+  color: #FBBF24;
+}
+
+[data-theme="dark"] .statusClosed {
+  background: rgba(107, 114, 128, 0.15);
+  color: #9CA3AF;
+}
+
+[data-theme="dark"] .conditionPoor {
+  background: rgba(220, 38, 38, 0.15);
+  color: #F87171;
+}
+
+[data-theme="dark"] .maintenanceBtn {
+  background: rgba(217, 119, 6, 0.15);
+  color: #FBBF24;
+}
+
+[data-theme="dark"] .maintenanceBtn:hover {
+  background: rgba(217, 119, 6, 0.25);
+}
+
+[data-theme="dark"] .equipmentItem,
+[data-theme="dark"] .maintenanceItem,
+[data-theme="dark"] .amenityBadge {
+  background: var(--bg-tertiary);
+}

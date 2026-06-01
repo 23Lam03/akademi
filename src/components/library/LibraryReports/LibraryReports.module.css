@@ -1,0 +1,235 @@
+.container {
+  width: 100%;
+  background: var(--card-bg, #ffffff);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border-color, #E5E7EB);
+  padding-bottom: 16px;
+}
+
+.tab {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-secondary, #6B7280);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab:hover {
+  background: var(--bg-hover, #F3F4F6);
+  color: var(--text-primary, #111827);
+}
+
+.activeTab {
+  background: #4F46E5;
+  color: white;
+}
+
+.activeTab:hover {
+  background: #4338CA;
+  color: white;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.dateRange {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary, #6B7280);
+}
+
+.dateRange svg {
+  flex-shrink: 0;
+}
+
+.select {
+  padding: 8px 32px 8px 12px;
+  border: 1px solid var(--border-color, #E5E7EB);
+  border-radius: 8px;
+  background: var(--card-bg, #ffffff);
+  color: var(--text-primary, #111827);
+  font-size: 14px;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+
+.select:focus {
+  outline: none;
+  border-color: #4F46E5;
+}
+
+.exportButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.exportBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid var(--border-color, #E5E7EB);
+  border-radius: 8px;
+  background: var(--card-bg, #ffffff);
+  color: var(--text-secondary, #6B7280);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.exportBtn:hover {
+  border-color: #4F46E5;
+  color: #4F46E5;
+  background: rgba(79, 70, 229, 0.05);
+}
+
+.exportBtn svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Charts Grid */
+.chartsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.chartCard {
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #E5E7EB);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.chartCardFull {
+  grid-column: 1 / -1;
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #E5E7EB);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.chartTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0 0 20px 0;
+}
+
+.chartWrapper {
+  height: 300px;
+  position: relative;
+}
+
+.chartWrapperLarge {
+  height: 500px;
+  position: relative;
+}
+
+/* Dark Mode */
+[data-theme="dark"] .container {
+  background: var(--card-bg, #1f2937);
+}
+
+[data-theme="dark"] .tabs {
+  border-color: var(--border-color, #4B5563);
+}
+
+[data-theme="dark"] .tab {
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .tab:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .select {
+  background-color: var(--card-bg, #1f2937);
+  border-color: var(--border-color, #4B5563);
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .exportBtn {
+  background: var(--card-bg, #1f2937);
+  border-color: var(--border-color, #4B5563);
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .exportBtn:hover {
+  border-color: #818CF8;
+  color: #818CF8;
+  background: rgba(79, 70, 229, 0.1);
+}
+
+[data-theme="dark"] .chartCard,
+[data-theme="dark"] .chartCardFull {
+  background: var(--card-bg, #1f2937);
+  border-color: var(--border-color, #4B5563);
+}
+
+[data-theme="dark"] .chartTitle {
+  color: var(--text-primary, #F9FAFB);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .chartsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .chartCardFull {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dateRange {
+    justify-content: center;
+  }
+
+  .exportButtons {
+    justify-content: center;
+  }
+
+  .tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tab {
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,112 @@
+.container {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.title {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.count {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  padding: var(--space-1) var(--space-2);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  font-weight: var(--font-medium);
+}
+
+.buttons {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.exportBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.exportBtn:hover {
+  background-color: var(--bg-hover);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.exportBtn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.exportBtn:active {
+  transform: scale(0.98);
+}
+
+.exportBtn svg {
+  flex-shrink: 0;
+}
+
+/* Dark Mode */
+[data-theme="dark"] .exportBtn {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-color-dark);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .exportBtn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-primary);
+}
+
+[data-theme="dark"] .title {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .count {
+  background-color: rgba(129, 140, 248, 0.2);
+  color: var(--color-primary);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+
+  .buttons {
+    flex-wrap: wrap;
+  }
+
+  .exportBtn {
+    flex: 1;
+    min-width: calc(50% - var(--space-1));
+    justify-content: center;
+    padding: var(--space-3) var(--space-3);
+  }
+
+  .exportBtn span {
+    display: block;
+  }
+}

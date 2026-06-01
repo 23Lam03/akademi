@@ -1,0 +1,207 @@
+.filterCard {
+  margin-bottom: var(--space-6);
+}
+
+.filterBody {
+  padding: var(--space-3) !important;
+}
+
+.filterTabs {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.filterTab {
+  padding: var(--space-3) var(--space-6);
+  border: none;
+  background-color: transparent;
+  font-size: var(--text-sm);
+  font-family: var(--font-family);
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.filterTab:hover {
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .filterTab:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.activeTab {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  font-weight: var(--font-medium);
+}
+
+[data-theme="dark"] .activeTab {
+  background-color: var(--color-primary-hover);
+  color: var(--color-primary-light);
+}
+
+.notificationsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.notificationCard {
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.notificationCard:hover {
+  transform: translateX(4px);
+  box-shadow: var(--shadow-md);
+}
+
+.unreadCard {
+  border-left: 3px solid var(--color-primary);
+}
+
+.notificationBody {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-6) !important;
+}
+
+.notificationIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.notificationIcon[data-type="announcement"] {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.notificationIcon[data-type="grade"] {
+  background-color: var(--color-success-light);
+  color: var(--color-success);
+}
+
+.notificationIcon[data-type="document"] {
+  background-color: var(--color-warning-light);
+  color: var(--color-warning);
+}
+
+.notificationIcon[data-type="reminder"] {
+  background-color: var(--color-danger-light);
+  color: var(--color-danger);
+}
+
+.notificationIcon[data-type="meeting"] {
+  background-color: #F3E8FF;
+  color: #7C3AED;
+}
+
+[data-theme="dark"] .notificationIcon[data-type="announcement"] {
+  background-color: var(--color-primary-hover);
+}
+
+[data-theme="dark"] .notificationIcon[data-type="grade"] {
+  background-color: var(--color-success-light);
+}
+
+[data-theme="dark"] .notificationIcon[data-type="document"] {
+  background-color: var(--color-warning-light);
+}
+
+[data-theme="dark"] .notificationIcon[data-type="reminder"] {
+  background-color: var(--color-danger-light);
+}
+
+.notificationContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.notificationHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.notificationTitle {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.unreadDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.notificationDescription {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-3);
+  line-height: 1.5;
+}
+
+.notificationMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.notificationDate {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.markReadButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .markReadButton {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-color);
+}
+
+.markReadButton:hover {
+  border-color: var(--color-success);
+  background-color: var(--color-success-light);
+  color: var(--color-success);
+}
+
+@media (max-width: 640px) {
+  .notificationBody {
+    flex-direction: column;
+  }
+
+  .markReadButton {
+    align-self: flex-end;
+  }
+}

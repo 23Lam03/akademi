@@ -1,0 +1,62 @@
+.filterBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--color-bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.filterIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  border-radius: var(--radius-md);
+}
+
+[data-theme="dark"] .filterIcon {
+  background: rgba(99, 102, 241, 0.15);
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex: 1;
+}
+
+.filters > * {
+  min-width: 160px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filterBar {
+    flex-wrap: wrap;
+  }
+
+  .filters {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .filters > * {
+    flex: 1;
+    min-width: 140px;
+  }
+
+  .filterIcon {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .filters > * {
+    min-width: 100%;
+  }
+}

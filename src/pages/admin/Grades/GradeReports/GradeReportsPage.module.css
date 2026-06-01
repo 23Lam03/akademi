@@ -1,0 +1,203 @@
+.page {
+  padding: 24px;
+  background-color: var(--color-gray-50);
+  min-height: 100vh;
+}
+
+[data-theme="dark"] .page {
+  background-color: var(--color-gray-900);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.headerLeft {
+  flex: 1;
+  min-width: 200px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.headerRight {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 1200px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tabsWrapper {
+  margin-bottom: 24px;
+  overflow-x: auto;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 2px solid var(--color-gray-200);
+  min-width: max-content;
+}
+
+[data-theme="dark"] .tabs {
+  border-bottom-color: var(--color-gray-700);
+}
+
+.tab {
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.tab:hover {
+  color: var(--color-primary);
+}
+
+.tab.active {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--color-primary);
+}
+
+.filterBar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.filterBar > * {
+  min-width: 150px;
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .filterBar {
+    flex-direction: column;
+  }
+
+  .filterBar > * {
+    width: 100%;
+  }
+}
+
+.reportWrapper {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reportContent {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.chartSection,
+.tableSection {
+  width: 100%;
+}
+
+.chartWrapper {
+  height: 300px;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .chartWrapper {
+    height: 250px;
+  }
+}
+
+.score {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.passRate {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.failRate {
+  color: var(--color-danger);
+  font-weight: 600;
+}
+
+@media print {
+  .headerRight,
+  .tabsWrapper,
+  .filterBar {
+    display: none !important;
+  }
+
+  .page {
+    padding: 0;
+    background: white;
+  }
+
+  .reportContent {
+    display: block;
+  }
+
+  .chartSection {
+    page-break-after: always;
+  }
+}

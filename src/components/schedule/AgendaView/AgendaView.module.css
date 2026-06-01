@@ -1,0 +1,382 @@
+.agendaViewContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 16px;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary, #1f2937);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filterButton {
+  padding: 6px 14px;
+  background: var(--bg-secondary, #f3f4f6);
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary, #6b7280);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filterButton:hover {
+  background: var(--bg-tertiary, #e5e7eb);
+  color: var(--text-primary, #1f2937);
+}
+
+.filterButton.active {
+  background: var(--primary-color, #3b82f6);
+  border-color: var(--primary-color, #3b82f6);
+  color: #ffffff;
+}
+
+.agendaList {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dayGroup {
+  background: var(--bg-primary, #ffffff);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.dayHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: var(--bg-secondary, #f9fafb);
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+}
+
+.dayHeader.today {
+  background: var(--primary-light, #eff6ff);
+  border-left: 4px solid var(--primary-color, #3b82f6);
+}
+
+.dayInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dayName {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary, #1f2937);
+  text-transform: capitalize;
+}
+
+.today .dayName {
+  color: var(--primary-color, #3b82f6);
+}
+
+.dayDate {
+  font-size: 13px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.scheduleCount {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary, #6b7280);
+  background: var(--bg-primary, #ffffff);
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.today .scheduleCount {
+  background: var(--primary-color, #3b82f6);
+  color: #ffffff;
+}
+
+.daySchedules {
+  display: flex;
+  flex-direction: column;
+}
+
+.scheduleItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.scheduleItem:last-child {
+  border-bottom: none;
+}
+
+.scheduleItem:hover {
+  background: var(--bg-secondary, #f9fafb);
+}
+
+.scheduleColor {
+  width: 4px;
+  height: 60px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.scheduleContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.scheduleMain {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.subjectName {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary, #1f2937);
+}
+
+.className {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--primary-color, #3b82f6);
+  padding: 2px 10px;
+  border-radius: 12px;
+}
+
+.scheduleMeta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.metaItem svg {
+  flex-shrink: 0;
+  opacity: 0.6;
+}
+
+.scheduleActions {
+  display: flex;
+  align-items: center;
+}
+
+.actionButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--text-secondary, #6b7280);
+  transition: all 0.2s ease;
+}
+
+.actionButton:hover {
+  background: var(--bg-tertiary, #e5e7eb);
+  color: var(--text-primary, #1f2937);
+}
+
+.noSchedule {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  color: var(--text-secondary, #6b7280);
+  font-size: 14px;
+}
+
+.noSchedule svg {
+  color: #10b981;
+}
+
+/* Empty State */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  background: var(--bg-primary, #ffffff);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.emptyState svg {
+  margin-bottom: 16px;
+  opacity: 0.5;
+  color: var(--text-secondary, #6b7280);
+}
+
+.emptyState p {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary, #1f2937);
+  margin: 0 0 8px 0;
+}
+
+.emptyState span {
+  font-size: 14px;
+  color: var(--text-secondary, #6b7280);
+}
+
+/* Dark Mode */
+[data-theme="dark"] .agendaViewContainer {
+  background: var(--bg-primary, #1f2937);
+}
+
+[data-theme="dark"] .header {
+  border-color: var(--border-color, #374151);
+}
+
+[data-theme="dark"] .title {
+  color: var(--text-primary, #f9fafb);
+}
+
+[data-theme="dark"] .filterButton {
+  background: var(--bg-secondary, #374151);
+  border-color: var(--border-color, #4b5563);
+  color: var(--text-secondary, #9ca3af);
+}
+
+[data-theme="dark"] .filterButton:hover {
+  background: var(--bg-tertiary, #4b5563);
+  color: var(--text-primary, #f9fafb);
+}
+
+[data-theme="dark"] .dayGroup {
+  background: var(--bg-primary, #1f2937);
+}
+
+[data-theme="dark"] .dayHeader {
+  background: var(--bg-secondary, #111827);
+  border-color: var(--border-color, #374151);
+}
+
+[data-theme="dark"] .dayHeader.today {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+[data-theme="dark"] .dayName {
+  color: var(--text-primary, #f9fafb);
+}
+
+[data-theme="dark"] .scheduleCount {
+  background: var(--bg-secondary, #374151);
+  color: var(--text-secondary, #9ca3af);
+}
+
+[data-theme="dark"] .today .scheduleCount {
+  background: var(--primary-color, #3b82f6);
+  color: #ffffff;
+}
+
+[data-theme="dark"] .scheduleItem:hover {
+  background: var(--bg-secondary, #111827);
+}
+
+[data-theme="dark"] .subjectName {
+  color: var(--text-primary, #f9fafb);
+}
+
+[data-theme="dark"] .metaItem {
+  color: var(--text-secondary, #9ca3af);
+}
+
+[data-theme="dark"] .actionButton:hover {
+  background: var(--bg-tertiary, #374151);
+  color: var(--text-primary, #f9fafb);
+}
+
+[data-theme="dark"] .emptyState {
+  background: var(--bg-primary, #1f2937);
+}
+
+[data-theme="dark"] .emptyState p {
+  color: var(--text-primary, #f9fafb);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filters {
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .scheduleItem {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .scheduleColor {
+    width: 100%;
+    height: 4px;
+  }
+
+  .scheduleMeta {
+    gap: 12px;
+  }
+
+  .scheduleActions {
+    align-self: flex-end;
+  }
+}

@@ -1,0 +1,312 @@
+.page {
+  padding: var(--space-6);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  cursor: pointer;
+  margin-bottom: var(--space-4);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.backButton:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.header {
+  margin-bottom: var(--space-6);
+}
+
+.title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.receiptCard {
+  background: white;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  margin-bottom: var(--space-6);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.receiptHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: var(--space-6);
+  border-bottom: 2px solid var(--border-default);
+  margin-bottom: var(--space-6);
+}
+
+.schoolInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.schoolLogo {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-lg);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.schoolName {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-1) 0;
+}
+
+.schoolAddress,
+.schoolPhone {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.receiptInfo {
+  text-align: right;
+}
+
+.receiptTitle {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.receiptNumber {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-1) 0;
+}
+
+.receiptDate {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.receiptBody {
+  margin-bottom: var(--space-6);
+}
+
+.section {
+  margin-bottom: var(--space-6);
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.sectionTitle {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 var(--space-3) 0;
+  padding-bottom: var(--space-2);
+  border-bottom: 1px dashed var(--border-default);
+}
+
+.infoGrid,
+.detailGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+.infoItem {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.label {
+  color: var(--text-secondary);
+  min-width: 120px;
+}
+
+.value {
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+.paymentDetails {
+  text-align: center;
+  padding: var(--space-4);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+}
+
+.amountSection {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.amountLabel {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+}
+
+.amountValue {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+}
+
+.amountInWords {
+  font-size: var(--text-base);
+  font-style: italic;
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-3) 0;
+}
+
+.methodRow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-full);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.notes {
+  color: var(--text-secondary);
+  margin: 0;
+  font-style: italic;
+}
+
+.receiptFooter {
+  display: flex;
+  justify-content: space-around;
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--border-default);
+  margin-top: var(--space-6);
+}
+
+.signatureSection {
+  text-align: center;
+  flex: 1;
+}
+
+.signatureLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.signatureBox {
+  min-height: 80px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: var(--space-2);
+}
+
+.signatureBox p {
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+}
+
+.notFound {
+  text-align: center;
+  padding: var(--space-12);
+}
+
+.notFound p {
+  color: var(--text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: var(--space-4);
+  }
+
+  .receiptCard {
+    padding: var(--space-4);
+  }
+
+  .receiptHeader {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .receiptInfo {
+    text-align: left;
+  }
+
+  .infoGrid,
+  .detailGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .receiptFooter {
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+}
+
+[data-theme="dark"] .receiptCard {
+  background: var(--bg-tertiary);
+  border-color: var(--border-default);
+}
+
+[data-theme="dark"] .schoolLogo {
+  background: rgba(129, 140, 248, 0.2);
+}
+
+[data-theme="dark"] .paymentDetails {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .methodRow {
+  background: var(--bg-primary);
+}
+
+@media print {
+  .backButton,
+  .actions {
+    display: none !important;
+  }
+
+  .receiptCard {
+    box-shadow: none;
+    border: none;
+    padding: 0;
+  }
+}

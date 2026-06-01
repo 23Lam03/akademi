@@ -1,0 +1,598 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.breadcrumb a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb a:hover {
+  color: var(--color-primary);
+}
+
+.separator {
+  color: var(--color-gray-400);
+}
+
+.current {
+  color: var(--text-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.title {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.headerActions {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.printButton,
+.downloadButton {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-md);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.printButton {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--color-gray-300);
+  color: var(--text-primary);
+}
+
+.printButton:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+.downloadButton {
+  background-color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  color: white;
+}
+
+.downloadButton:hover {
+  background-color: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+}
+
+/* Student Info Card */
+.studentInfoCard {
+  display: flex;
+  gap: var(--spacing-xl);
+  padding: var(--spacing-xl);
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dark"] .studentInfoCard {
+  background-color: var(--bg-secondary);
+}
+
+.avatarSection {
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-theme="dark"] .avatar {
+  background-color: rgba(99, 102, 241, 0.2);
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md) var(--spacing-xl);
+  flex: 1;
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.infoLabel {
+  font-size: var(--font-size-xs);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+}
+
+.infoValue {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+}
+
+/* Transcript */
+.transcript {
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: var(--spacing-xl);
+  overflow: hidden;
+}
+
+[data-theme="dark"] .transcript {
+  background-color: var(--bg-secondary);
+}
+
+/* Transcript Header */
+.transcriptHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  border-bottom: 2px solid var(--color-gray-300);
+  margin-bottom: var(--spacing-lg);
+}
+
+[data-theme="dark"] .transcriptHeader {
+  border-bottom-color: var(--color-gray-600);
+}
+
+.schoolLogo {
+  flex-shrink: 0;
+}
+
+.schoolInfo {
+  flex: 1;
+}
+
+.schoolInfo h2 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+  margin: 0 0 var(--spacing-sm);
+}
+
+.schoolInfo p {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin: var(--spacing-xs) 0;
+}
+
+.transcriptMeta {
+  text-align: right;
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.transcriptTitle {
+  text-align: center;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  margin: var(--spacing-lg) 0 var(--spacing-xl);
+}
+
+/* Year Section */
+.yearSection {
+  margin-bottom: var(--spacing-xl);
+}
+
+.yearTitle {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+[data-theme="dark"] .yearTitle {
+  border-bottom-color: var(--color-gray-600);
+}
+
+/* Table */
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+}
+
+.table th,
+.table td {
+  padding: var(--spacing-sm) var(--spacing-md);
+  text-align: center;
+  border: 1px solid var(--color-gray-300);
+}
+
+[data-theme="dark"] .table th,
+[data-theme="dark"] .table td {
+  border-color: var(--color-gray-600);
+}
+
+.table th {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-xs);
+}
+
+[data-theme="dark"] .table th {
+  background-color: var(--bg-tertiary);
+}
+
+.sttCol {
+  width: 50px;
+}
+
+.subjectCol {
+  min-width: 150px;
+}
+
+.semesterCol {
+  width: 70px;
+}
+
+.yearCol {
+  width: 80px;
+}
+
+.subjectName {
+  text-align: left !important;
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+}
+
+.yearAverage {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.gradeBadge {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  border-radius: var(--radius-sm);
+  color: white;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-xs);
+}
+
+/* Conduct Row */
+.conductRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  border-top: 1px dashed var(--color-gray-300);
+}
+
+[data-theme="dark"] .conductRow {
+  border-top-color: var(--color-gray-600);
+}
+
+.conductLabel {
+  font-weight: var(--font-weight-medium);
+  color: var(--text-secondary);
+}
+
+.conductBadge {
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+}
+
+.conductBadge[data-type="success"] {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: var(--color-success);
+}
+
+.conductBadge[data-type="primary"] {
+  background-color: rgba(99, 102, 241, 0.1);
+  color: var(--color-primary);
+}
+
+.conductBadge[data-type="info"] {
+  background-color: rgba(59, 130, 246, 0.1);
+  color: var(--color-info);
+}
+
+.conductSeparator {
+  color: var(--color-gray-400);
+}
+
+/* Summary Section */
+.summary {
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  border-top: 2px solid var(--color-gray-300);
+}
+
+[data-theme="dark"] .summary {
+  border-top-color: var(--color-gray-600);
+}
+
+.summaryTitle {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--spacing-md);
+}
+
+.summaryGrid {
+  display: flex;
+  gap: var(--spacing-xl);
+}
+
+.summaryItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.summaryLabel {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.summaryValue {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.summaryGrade {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: var(--radius-md);
+  color: white;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-lg);
+  text-align: center;
+}
+
+/* Signatures */
+.signatures {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--spacing-2xl);
+  padding-top: var(--spacing-lg);
+}
+
+.signature {
+  text-align: center;
+  width: 200px;
+}
+
+.signatureLabel {
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--spacing-xs);
+}
+
+.signatureName {
+  font-size: var(--font-size-xs);
+  color: var(--text-tertiary);
+  margin: 0 0 var(--spacing-xl);
+}
+
+.signatureLine {
+  height: 60px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.signatureLine p {
+  margin: 0;
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+}
+
+/* GPA Widget */
+.gpaWidget {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-xl);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  border-radius: var(--radius-lg);
+  color: white;
+}
+
+.gpaMain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gpaLabel {
+  font-size: var(--font-size-sm);
+  opacity: 0.9;
+}
+
+.gpaValue {
+  font-size: 48px;
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  margin: var(--spacing-sm) 0;
+}
+
+.gpaGrade {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  opacity: 0.9;
+}
+
+.gpaStats {
+  display: flex;
+  gap: var(--spacing-2xl);
+}
+
+.gpaStat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gpaStatValue {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+}
+
+.gpaStatLabel {
+  font-size: var(--font-size-sm);
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .infoGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .studentInfoCard {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .infoGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .headerActions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .printButton,
+  .downloadButton {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .transcriptHeader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .transcriptMeta {
+    text-align: center;
+  }
+
+  .summaryGrid {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  .signatures {
+    flex-direction: column;
+    gap: var(--spacing-xl);
+    align-items: center;
+  }
+
+  .gpaWidget {
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+
+  .gpaStats {
+    width: 100%;
+    justify-content: space-around;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .breadcrumb,
+  .header,
+  .studentInfoCard,
+  .gpaWidget {
+    display: none !important;
+  }
+
+  .page {
+    padding: 0;
+    margin: 0;
+  }
+
+  .transcript {
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .transcriptHeader {
+    margin-bottom: var(--spacing-md);
+  }
+
+  .schoolLogo svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .table {
+    font-size: 10pt;
+  }
+
+  .table th,
+  .table td {
+    padding: 4pt 6pt;
+  }
+
+  .signatures {
+    margin-top: var(--spacing-lg);
+  }
+
+  .signature {
+    width: 150pt;
+  }
+}

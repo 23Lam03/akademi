@@ -1,0 +1,603 @@
+/* =====================================================
+   LOGIN PAGE - Split Layout Design
+   ===================================================== */
+
+.loginPage {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* =====================================================
+   LEFT SIDE - BRANDING
+   ===================================================== */
+
+.brandingSide {
+  flex: 0 0 40%;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary) 100%);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-theme="dark"] .brandingSide {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #1e1b4b 100%);
+}
+
+.brandingContent {
+  position: relative;
+  z-index: 1;
+  padding: var(--space-8);
+  text-align: center;
+  color: white;
+  width: 100%;
+  max-width: 480px;
+}
+
+/* Decorative Elements */
+.decorativeCircle1 {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  top: -100px;
+  right: -100px;
+}
+
+.decorativeCircle2 {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  bottom: 50px;
+  left: -80px;
+}
+
+.decorativeCircle3 {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  bottom: 150px;
+  right: 20px;
+}
+
+.decorativeRect1 {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  top: 120px;
+  left: 40px;
+  transform: rotate(15deg);
+}
+
+.decorativeRect2 {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  bottom: 80px;
+  right: 60px;
+  transform: rotate(-20deg);
+}
+
+/* Logo */
+.brandingLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-12);
+}
+
+.logoIcon {
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: white;
+  backdrop-filter: blur(10px);
+}
+
+.logoText {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: white;
+}
+
+/* Main Content */
+.brandingMain {
+  margin-bottom: var(--space-8);
+}
+
+.brandingTitle {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: var(--font-bold);
+  color: white;
+  line-height: 1.2;
+  margin-bottom: var(--space-4);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.brandingSubtitle {
+  font-size: var(--text-lg);
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Illustrations */
+.illustration {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  opacity: 0.6;
+}
+
+.illustration2 {
+  position: absolute;
+  top: 100px;
+  right: 30px;
+  opacity: 0.5;
+}
+
+/* =====================================================
+   RIGHT SIDE - FORM
+   ===================================================== */
+
+.formSide {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8);
+  background: var(--bg-page);
+}
+
+[data-theme="dark"] .formSide {
+  background: var(--bg-page);
+}
+
+.formContainer {
+  width: 100%;
+  max-width: 420px;
+  animation: fadeInUp 0.5s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Form Header */
+.formHeader {
+  text-align: center;
+  margin-bottom: var(--space-8);
+}
+
+.formLogoIcon {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary));
+  border-radius: var(--radius-xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: var(--font-bold);
+  font-size: var(--text-2xl);
+  margin: 0 auto var(--space-4);
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.3);
+}
+
+[data-theme="dark"] .formLogoIcon {
+  box-shadow: 0 4px 14px rgba(129, 140, 248, 0.25);
+}
+
+.formTitle {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-2);
+}
+
+.formSubtitle {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.inputWrapper {
+  width: 100%;
+}
+
+.passwordWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.togglePassword {
+  position: absolute;
+  right: var(--space-3);
+  top: 34px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: var(--space-1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-fast);
+  z-index: 2;
+}
+
+.togglePassword:hover {
+  color: var(--text-secondary);
+}
+
+/* Form Options */
+.formOptions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: calc(-1 * var(--space-2));
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.checkboxCustom {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  background: var(--bg-surface);
+}
+
+.checkbox:checked + .checkboxCustom {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.checkbox:checked + .checkboxCustom::after {
+  content: '';
+  width: 5px;
+  height: 9px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin-bottom: 2px;
+}
+
+.checkboxText {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.forgotLink {
+  font-size: var(--text-sm);
+  color: var(--color-primary);
+  font-weight: var(--font-medium);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.forgotLink:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin: var(--space-2) 0;
+}
+
+.dividerLine {
+  flex: 1;
+  height: 1px;
+  background: var(--border-color);
+}
+
+[data-theme="dark"] .dividerLine {
+  background: var(--border-color);
+}
+
+.dividerText {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+/* Social Buttons */
+.socialButtons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.socialButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  width: 100%;
+  height: 44px;
+  padding: 0 var(--space-4);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-family);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.socialButton:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-color);
+}
+
+.socialButton svg {
+  flex-shrink: 0;
+}
+
+/* Demo Box */
+.demoBox {
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  background: var(--color-primary-light);
+  border: 1px dashed var(--color-primary);
+  border-radius: var(--radius-lg);
+}
+
+[data-theme="dark"] .demoBox {
+  background: rgba(79, 70, 229, 0.15);
+  border-color: var(--color-primary);
+}
+
+.demoHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-3);
+}
+
+.demoCredentials {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.demoItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.demoRole {
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+  min-width: 60px;
+}
+
+.demoItem code {
+  font-family: var(--font-family-mono);
+  font-size: var(--text-xs);
+  background: var(--bg-surface);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .demoItem code {
+  background: var(--bg-tertiary);
+}
+
+/* Register Prompt */
+.registerPrompt {
+  margin-top: var(--space-6);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .registerPrompt {
+  border-color: var(--border-color);
+}
+
+.registerLink {
+  color: var(--color-primary);
+  font-weight: var(--font-semibold);
+  text-decoration: none;
+  margin-left: var(--space-1);
+  transition: color var(--transition-fast);
+}
+
+.registerLink:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+/* =====================================================
+   RESPONSIVE - Tablet/Mobile
+   ===================================================== */
+
+@media (max-width: 1024px) {
+  .brandingSide {
+    flex: 0 0 35%;
+  }
+
+  .brandingTitle {
+    font-size: var(--text-2xl);
+  }
+
+  .brandingSubtitle {
+    font-size: var(--text-base);
+  }
+
+  .illustration,
+  .illustration2 {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .loginPage {
+    flex-direction: column;
+  }
+
+  .brandingSide {
+    flex: 0 0 auto;
+    padding: var(--space-8) var(--space-4);
+    min-height: auto;
+  }
+
+  .brandingContent {
+    padding: var(--space-4);
+    max-width: 100%;
+  }
+
+  .brandingLogo {
+    margin-bottom: var(--space-6);
+  }
+
+  .logoIcon {
+    width: 40px;
+    height: 40px;
+    font-size: var(--text-xl);
+  }
+
+  .logoText {
+    font-size: var(--text-2xl);
+  }
+
+  .brandingMain {
+    margin-bottom: 0;
+  }
+
+  .brandingTitle {
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-2);
+  }
+
+  .brandingSubtitle {
+    font-size: var(--text-sm);
+  }
+
+  .decorativeCircle1,
+  .decorativeCircle2,
+  .decorativeCircle3,
+  .decorativeRect1,
+  .decorativeRect2 {
+    display: none;
+  }
+
+  .formSide {
+    flex: 1;
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .formContainer {
+    max-width: 100%;
+  }
+
+  .formLogoIcon {
+    width: 48px;
+    height: 48px;
+    font-size: var(--text-xl);
+  }
+
+  .formTitle {
+    font-size: var(--text-xl);
+  }
+
+  .demoBox {
+    padding: var(--space-3);
+  }
+
+  .demoItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-1);
+  }
+
+  .demoRole {
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .brandingSide {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .formSide {
+    padding: var(--space-4) var(--space-4);
+  }
+
+  .formOptions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+
+  .socialButton {
+    height: 42px;
+    font-size: var(--text-xs);
+  }
+}

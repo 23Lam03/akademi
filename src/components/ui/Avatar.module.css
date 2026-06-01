@@ -1,0 +1,151 @@
+.avatar {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  font-weight: var(--font-semibold);
+  text-transform: uppercase;
+  user-select: none;
+}
+
+/* ---------- Shapes ---------- */
+.avatarCircle {
+  border-radius: var(--radius-full);
+}
+
+.avatarSquare {
+  border-radius: var(--radius-md);
+}
+
+/* ---------- Sizes ---------- */
+.avatar2xs {
+  width: 20px;
+  height: 20px;
+  font-size: 8px;
+}
+
+.avatarXs {
+  width: 24px;
+  height: 24px;
+  font-size: 10px;
+}
+
+.avatarSm {
+  width: 32px;
+  height: 32px;
+  font-size: var(--text-xs);
+}
+
+.avatarMd {
+  width: 40px;
+  height: 40px;
+  font-size: var(--text-sm);
+}
+
+.avatarLg {
+  width: 56px;
+  height: 56px;
+  font-size: var(--text-lg);
+}
+
+.avatarXl {
+  width: 72px;
+  height: 72px;
+  font-size: var(--text-2xl);
+}
+
+.avatar2xl {
+  width: 96px;
+  height: 96px;
+  font-size: var(--text-3xl);
+}
+
+/* ---------- Image ---------- */
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Initials ---------- */
+.initials {
+  line-height: 1;
+}
+
+/* ---------- Status Indicator ---------- */
+.status {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border-radius: var(--radius-full);
+  border: 2px solid var(--bg-surface);
+  width: 25%;
+  height: 25%;
+  min-width: 8px;
+  min-height: 8px;
+}
+
+.statusOnline {
+  background-color: var(--color-success);
+}
+
+.statusOffline {
+  background-color: var(--text-muted);
+}
+
+.statusBusy {
+  background-color: var(--color-danger);
+}
+
+.statusAway {
+  background-color: var(--color-warning);
+}
+
+/* ---------- Avatar Group ---------- */
+.group {
+  display: flex;
+  align-items: center;
+}
+
+.group.overlap .groupItem {
+  margin-left: -8px;
+  border: 2px solid var(--bg-surface);
+}
+
+.group.overlap .groupItem:first-child {
+  margin-left: 0;
+}
+
+.groupItem {
+  position: relative;
+}
+
+.remaining {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-tertiary);
+  color: var(--text-secondary);
+  font-weight: var(--font-semibold);
+  font-size: var(--text-xs);
+  border-radius: var(--radius-full);
+}
+
+/* ---------- Dark Mode ---------- */
+[data-theme="dark"] .avatar {
+  background-color: rgba(129, 140, 248, 0.2);
+  color: var(--color-primary);
+}
+
+[data-theme="dark"] .status {
+  border-color: var(--bg-surface);
+}
+
+[data-theme="dark"] .remaining {
+  background-color: var(--bg-tertiary);
+  color: var(--text-secondary);
+}

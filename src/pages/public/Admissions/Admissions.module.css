@@ -1,0 +1,752 @@
+.admissionsPage {
+  width: 100%;
+}
+
+/* Animations */
+.animateIn {
+  opacity: 0;
+  transform: translateY(24px);
+  animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Page Hero */
+.pageHeader {
+  background: linear-gradient(135deg, #EEF2FF 0%, #F0FDF4 50%, #FDF4FF 100%);
+  padding: 80px 0 100px;
+  text-align: center;
+}
+
+[data-theme="dark"] .pageHeader {
+  background: linear-gradient(135deg, #1E1B4B 0%, #064E3B 50%, #2E1065 100%);
+}
+
+.headerContainer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.sectionTag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 16px;
+  background: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(79, 70, 229, 0.12);
+  border-radius: 100px;
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-4);
+}
+
+.pageTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0 0 var(--space-4);
+  letter-spacing: -0.02em;
+}
+
+.pageSubtitle {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* Sections */
+.section {
+  padding: var(--space-12) 0;
+  background-color: var(--bg-surface);
+}
+
+[data-theme="dark"] .section {
+  background-color: var(--bg-surface);
+}
+
+.sectionContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: var(--space-12);
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: var(--space-2) 0 var(--space-4);
+  letter-spacing: -0.02em;
+}
+
+.sectionSubtitle {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Requirements Section */
+.requirementsCard {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-8);
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+}
+
+.requirementsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.requirementItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.checkIcon {
+  width: 28px;
+  height: 28px;
+  background: var(--color-primary-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-success);
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .checkIcon {
+  background: var(--color-success);
+  color: white;
+}
+
+.requirementItem span:last-child {
+  font-size: var(--text-base);
+  color: var(--text-primary);
+  line-height: 1.6;
+  padding-top: 3px;
+}
+
+/* Process Section */
+.processSection {
+  padding: var(--space-12) 0;
+  background-color: var(--bg-page);
+}
+
+[data-theme="dark"] .processSection {
+  background-color: var(--bg-page);
+}
+
+.processSteps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-4);
+}
+
+.processStep {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-6);
+  background: var(--bg-surface);
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  position: relative;
+  transition: all var(--transition-base);
+}
+
+[data-theme="dark"] .processStep {
+  background: var(--bg-surface);
+}
+
+.processStep:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary);
+}
+
+.processStep::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: -24px;
+  width: 24px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary));
+}
+
+.processStep:last-child::after {
+  display: none;
+}
+
+.stepNumber {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  background: var(--color-primary);
+  color: white;
+  font-size: var(--text-sm);
+  font-weight: 800;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.stepIconWrapper {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--color-primary-light), var(--color-primary-light));
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+[data-theme="dark"] .stepIconWrapper {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary));
+  color: var(--color-primary);
+}
+
+.stepTitle {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-2);
+}
+
+.stepDescription {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: var(--leading-relaxed);
+  margin: 0;
+}
+
+/* Tuition Section */
+.tuitionTableWrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+.tuitionTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-surface);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .tuitionTable {
+  background: var(--bg-surface);
+}
+
+.tuitionTable th,
+.tuitionTable td {
+  padding: var(--space-4);
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tuitionTable th {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary));
+  color: white;
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tuitionTable td {
+  font-size: var(--text-base);
+  color: var(--text-primary);
+}
+
+.tuitionTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tuitionTable tbody tr:hover {
+  background: rgba(79, 70, 229, 0.03);
+}
+
+[data-theme="dark"] .tuitionTable tbody tr:hover {
+  background: rgba(79, 70, 229, 0.08);
+}
+
+.tuitionValue {
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+}
+
+.tuitionNote {
+  max-width: 800px;
+  margin: var(--space-6) auto 0;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  text-align: center;
+  font-style: italic;
+}
+
+/* Dates Section */
+.datesSection {
+  padding: var(--space-12) 0;
+  background-color: var(--bg-surface);
+}
+
+[data-theme="dark"] .datesSection {
+  background-color: var(--bg-surface);
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: var(--space-12);
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 12px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, var(--color-primary), var(--color-primary));
+}
+
+.timelineItem {
+  position: relative;
+  padding-bottom: var(--space-8);
+}
+
+.timelineItem:last-child {
+  padding-bottom: 0;
+}
+
+.timelineItem::before {
+  content: '';
+  position: absolute;
+  left: calc(-1 * var(--space-12) + 8px);
+  top: 4px;
+  width: 10px;
+  height: 10px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  border: 2px solid var(--bg-surface);
+  box-shadow: 0 0 0 3px var(--color-primary);
+}
+
+[data-theme="dark"] .timelineItem::before {
+  border-color: var(--bg-surface);
+}
+
+.timelineDate {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-primary);
+  margin-bottom: var(--space-2);
+}
+
+.timelineDate svg {
+  flex-shrink: 0;
+}
+
+.timelineContent {
+  background: var(--bg-page);
+  padding: var(--space-4);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  transition: all var(--transition-base);
+}
+
+[data-theme="dark"] .timelineContent {
+  background: var(--bg-tertiary);
+}
+
+.timelineContent:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+}
+
+.timelineTitle {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-2);
+}
+
+.timelineDescription {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: var(--leading-relaxed);
+}
+
+/* Form Section */
+.formCard {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-8);
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.formLabel {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+}
+
+.required {
+  color: var(--color-danger);
+}
+
+.formSelect {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: var(--text-base);
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  outline: none;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+[data-theme="dark"] .formSelect {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.formSelect:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.formTextarea {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: var(--text-base);
+  font-family: inherit;
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  outline: none;
+  resize: vertical;
+  min-height: 100px;
+  transition: all var(--transition-fast);
+}
+
+[data-theme="dark"] .formTextarea {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.formTextarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.formTextarea::placeholder {
+  color: var(--text-muted);
+}
+
+.formActions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.formNote {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* CTA Section */
+.ctaSection {
+  background: linear-gradient(135deg, #4F46E5, #8B5CF6);
+  padding: var(--space-12) 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ctaSection::before {
+  content: '';
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  top: -150px;
+  right: -100px;
+}
+
+.ctaSection::after {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.02);
+  bottom: -100px;
+  left: -50px;
+}
+
+.ctaContainer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+  position: relative;
+  z-index: 1;
+}
+
+.ctaTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: white;
+  margin: 0 0 var(--space-4);
+  letter-spacing: -0.02em;
+}
+
+.ctaDescription {
+  font-size: var(--text-lg);
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0 0 var(--space-8);
+  line-height: 1.7;
+}
+
+.ctaActions {
+  display: flex;
+  gap: var(--space-4);
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: var(--space-6);
+}
+
+.ctaButtonPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 14px 28px;
+  background: white;
+  color: var(--color-primary);
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all var(--transition-base);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.ctaButtonPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  text-decoration: none;
+  color: var(--color-primary);
+}
+
+.ctaButtonPrimary svg {
+  transition: transform var(--transition-fast);
+}
+
+.ctaButtonPrimary:hover svg {
+  transform: translateX(4px);
+}
+
+.ctaButtonSecondary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 14px 28px;
+  background: transparent;
+  color: white;
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all var(--transition-base);
+}
+
+.ctaButtonSecondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: white;
+  text-decoration: none;
+  color: white;
+}
+
+.ctaContact {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: var(--text-base);
+}
+
+.contactItem svg {
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .processSteps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .processStep:nth-child(4) {
+    grid-column: 1 / 2;
+    margin-left: 25%;
+  }
+  
+  .processStep:nth-child(5) {
+    grid-column: 2 / 4;
+    margin-right: 25%;
+  }
+  
+  .processStep:nth-child(4)::after,
+  .processStep:nth-child(5)::after {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .processSteps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .processStep:nth-child(3) {
+    grid-column: 1 / 3;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .processStep:nth-child(4),
+  .processStep:nth-child(5) {
+    grid-column: auto;
+    margin: 0;
+  }
+  
+  .processStep::after {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .pageHeader {
+    padding: 60px 0 80px;
+  }
+  
+  .pageTitle {
+    font-size: 2.25rem;
+  }
+  
+  .sectionTitle {
+    font-size: 2rem;
+  }
+  
+  .processSteps {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+  
+  .ctaTitle {
+    font-size: 2rem;
+  }
+  
+  .ctaActions {
+    flex-direction: column;
+  }
+  
+  .ctaButtonPrimary,
+  .ctaButtonSecondary {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .ctaContact {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+}
+
+@media (max-width: 480px) {
+  .pageTitle {
+    font-size: 1.875rem;
+  }
+  
+  .sectionTitle {
+    font-size: 1.75rem;
+  }
+  
+  .ctaTitle {
+    font-size: 1.75rem;
+  }
+}

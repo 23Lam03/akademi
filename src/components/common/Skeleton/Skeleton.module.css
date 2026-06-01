@@ -1,0 +1,138 @@
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-gray-200) 25%,
+    var(--color-gray-100) 50%,
+    var(--color-gray-200) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite ease-in-out;
+}
+
+[data-theme="dark"] .skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-gray-700) 25%,
+    var(--color-gray-600) 50%,
+    var(--color-gray-700) 75%
+  );
+  background-size: 200% 100%;
+}
+
+.skeletonRectangular {
+  border-radius: var(--border-radius-sm);
+}
+
+.skeletonCircle {
+  border-radius: 50%;
+}
+
+.skeletonRounded {
+  border-radius: var(--border-radius-lg);
+}
+
+.skeletonLine {
+  border-radius: var(--border-radius-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.skeletonLine:last-child {
+  margin-bottom: 0;
+}
+
+.textWrapper {
+  width: 100%;
+}
+
+/* Avatar */
+.avatarWrapper {
+  display: inline-flex;
+}
+
+.avatarSm {
+  width: 32px;
+  height: 32px;
+}
+
+.avatarMd {
+  width: 40px;
+  height: 40px;
+}
+
+.avatarLg {
+  width: 56px;
+  height: 56px;
+}
+
+.avatarXl {
+  width: 80px;
+  height: 80px;
+}
+
+/* Card */
+.cardWrapper {
+  padding: var(--spacing-lg);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.cardTitleWrapper {
+  flex: 1;
+}
+
+.cardText {
+  margin-top: var(--spacing-md);
+}
+
+/* Table */
+.tableWrapper {
+  width: 100%;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+}
+
+.tableHeader {
+  display: flex;
+  padding: var(--spacing-md) var(--spacing-lg);
+  background-color: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tableHeaderCell {
+  padding-right: var(--spacing-md);
+}
+
+.tableRow {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-bottom: 1px solid var(--border-color-light);
+}
+
+.tableRow:last-child {
+  border-bottom: none;
+}
+
+.tableCell {
+  padding-right: var(--spacing-md);
+}
+
+/* Animation */
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

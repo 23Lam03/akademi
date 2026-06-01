@@ -1,0 +1,201 @@
+.container {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+[data-theme="dark"] .container {
+  background: var(--bg-surface);
+  border-color: var(--border-color);
+}
+
+.gpaSection {
+  margin-bottom: 20px;
+}
+
+.gpaMain {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.gpaDisplay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gpaValue {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.gpaLabel {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.gpaSecondary {
+  display: flex;
+  gap: 24px;
+}
+
+.gpaItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 20px;
+  background: var(--bg-surface);
+  border-radius: 8px;
+}
+
+[data-theme="dark"] .gpaItem {
+  background: var(--bg-surface);
+}
+
+.gpaItemLabel {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.gpaItemValue {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.progressSection {
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .progressSection {
+  border-top-color: var(--border-color);
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.progressLabel {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.nextLevel {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .nextLevel {
+  color: var(--text-primary);
+}
+
+.progressBar {
+  height: 8px;
+  background: var(--bg-surface);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+[data-theme="dark"] .progressBar {
+  background: var(--bg-surface);
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .statsGrid {
+  border-top-color: var(--border-color);
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.statIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.statContent {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.statValue {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+[data-theme="dark"] .statValue {
+  color: var(--text-primary);
+}
+
+.statLabel {
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 768px) {
+  .gpaMain {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .gpaSecondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .gpaValue {
+    font-size: 40px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .statItem {
+    padding: 12px;
+    background: var(--bg-surface);
+    border-radius: 8px;
+  }
+
+  [data-theme="dark"] .statItem {
+    background: var(--bg-surface);
+  }
+}

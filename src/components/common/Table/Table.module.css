@@ -1,0 +1,207 @@
+.wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.tableContainer {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  background-color: var(--bg-surface);
+}
+
+.table thead {
+  background-color: var(--bg-tertiary);
+}
+
+.table thead tr {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table th {
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+  font-weight: var(--font-semibold);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.thContent {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.sortable {
+  cursor: pointer;
+}
+
+.sortable:hover {
+  color: var(--text-primary);
+}
+
+.sorted {
+  color: var(--color-primary);
+}
+
+.sortIcon {
+  display: flex;
+  align-items: center;
+}
+
+.table td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-color-light);
+  color: var(--text-primary);
+  vertical-align: middle;
+  line-height: 1.5;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ---------- Row States ---------- */
+.striped td {
+  background-color: var(--bg-tertiary);
+}
+
+.hoverable tbody tr:hover td {
+  background-color: var(--bg-hover);
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  background-color: var(--bg-hover);
+}
+
+/* ---------- Skeleton Loading ---------- */
+.skeletonRow td {
+  padding: var(--space-3) var(--space-4);
+}
+
+.skeletonCell {
+  height: 20px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    90deg,
+    var(--bg-tertiary) 25%,
+    var(--bg-hover) 50%,
+    var(--bg-tertiary) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  width: 80%;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ---------- Empty State ---------- */
+.emptyWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12) var(--space-4);
+  text-align: center;
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-lg);
+}
+
+.emptyIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-tertiary);
+  color: var(--text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.emptyText {
+  font-size: var(--text-base);
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-1);
+}
+
+.emptyDesc {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ---------- Dark Mode ---------- */
+[data-theme="dark"] .tableContainer {
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .table {
+  background-color: var(--bg-surface);
+}
+
+[data-theme="dark"] .table thead {
+  background-color: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .table thead tr {
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .table th {
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .table td {
+  border-color: var(--border-color-light);
+}
+
+[data-theme="dark"] .striped td {
+  background-color: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .skeletonCell {
+  background: linear-gradient(
+    90deg,
+    var(--bg-tertiary) 25%,
+    var(--bg-hover) 50%,
+    var(--bg-tertiary) 75%
+  );
+  background-size: 200% 100%;
+}
+
+[data-theme="dark"] .emptyWrapper {
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .emptyIcon {
+  background-color: var(--bg-tertiary);
+  color: var(--text-muted);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 767px) {
+  .table th,
+  .table td {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-xs);
+  }
+}

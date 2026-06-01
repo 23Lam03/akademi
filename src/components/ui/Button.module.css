@@ -1,0 +1,273 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-family);
+  font-weight: var(--font-medium);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+  white-space: nowrap;
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  height: 40px;
+  position: relative;
+  user-select: none;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  box-shadow: var(--focus-ring);
+}
+
+/* ---------- Sizes ---------- */
+.buttonSm {
+  height: 32px;
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--text-xs);
+  border-radius: var(--radius-sm);
+  gap: var(--space-1);
+}
+
+.buttonLg {
+  height: 48px;
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--text-base);
+  border-radius: var(--radius-lg);
+  gap: var(--space-3);
+}
+
+.buttonFull {
+  width: 100%;
+}
+
+/* ---------- Primary Variant ---------- */
+.buttonPrimary {
+  background-color: var(--color-primary);
+  color: var(--text-inverse);
+  border: 1px solid transparent;
+}
+
+.buttonPrimary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.buttonPrimary:active:not(:disabled) {
+  background-color: var(--color-primary-active);
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* ---------- Secondary Variant ---------- */
+.buttonSecondary {
+  background-color: var(--color-secondary);
+  color: var(--text-inverse);
+  border: 1px solid transparent;
+}
+
+.buttonSecondary:hover:not(:disabled) {
+  background-color: var(--color-secondary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+
+.buttonSecondary:active:not(:disabled) {
+  background-color: var(--color-secondary-active);
+  transform: translateY(0);
+}
+
+/* ---------- Success Variant ---------- */
+.buttonSuccess {
+  background-color: var(--color-success);
+  color: var(--text-inverse);
+  border: 1px solid transparent;
+}
+
+.buttonSuccess:hover:not(:disabled) {
+  background-color: var(--color-success-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.buttonSuccess:active:not(:disabled) {
+  background-color: var(--color-success-active);
+  transform: translateY(0);
+}
+
+/* ---------- Danger / Error Variant ---------- */
+.buttonDanger {
+  background-color: var(--color-danger);
+  color: var(--text-inverse);
+  border: 1px solid transparent;
+}
+
+.buttonDanger:hover:not(:disabled) {
+  background-color: var(--color-danger-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+.buttonDanger:active:not(:disabled) {
+  background-color: var(--color-danger-active);
+  transform: translateY(0);
+}
+
+.buttonError {
+  background-color: var(--color-error);
+  color: var(--text-inverse);
+  border: 1px solid transparent;
+}
+
+.buttonError:hover:not(:disabled) {
+  background-color: var(--color-error-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+/* ---------- Warning Variant ---------- */
+.buttonWarning {
+  background-color: var(--color-warning);
+  color: #1a1a1a;
+  border: 1px solid transparent;
+}
+
+.buttonWarning:hover:not(:disabled) {
+  background-color: var(--color-warning-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.buttonWarning:active:not(:disabled) {
+  background-color: var(--color-warning-active);
+  transform: translateY(0);
+}
+
+/* ---------- Outline Variants ---------- */
+.buttonOutline {
+  background-color: transparent;
+  border: 1.5px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.buttonOutline:hover:not(:disabled) {
+  background-color: var(--bg-hover);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.buttonOutlinePrimary {
+  background-color: transparent;
+  border: 1.5px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.buttonOutlinePrimary:hover:not(:disabled) {
+  background-color: var(--color-primary-light);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+/* ---------- Ghost Variant ---------- */
+.buttonGhost {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid transparent;
+}
+
+.buttonGhost:hover:not(:disabled) {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.buttonGhost:active:not(:disabled) {
+  background-color: var(--bg-active);
+}
+
+.buttonGhostPrimary {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 1px solid transparent;
+}
+
+.buttonGhostPrimary:hover:not(:disabled) {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+/* ---------- Disabled State ---------- */
+.buttonDisabled,
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* ---------- Icon Only Button ---------- */
+.buttonIcon {
+  width: 40px;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.buttonIcon.buttonSm {
+  width: 32px;
+}
+
+.buttonIcon.buttonLg {
+  width: 48px;
+}
+
+/* ---------- Loading State ---------- */
+.buttonLoading {
+  color: transparent !important;
+  position: relative;
+  cursor: wait;
+}
+
+.spinner {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- Dark Mode Adjustments ---------- */
+[data-theme="dark"] .buttonOutline:hover:not(:disabled) {
+  background-color: rgba(79, 70, 229, 0.1);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+[data-theme="dark"] .buttonGhost:hover:not(:disabled) {
+  background-color: var(--bg-hover);
+}
+
+[data-theme="dark"] .buttonGhostPrimary:hover:not(:disabled) {
+  background-color: rgba(129, 140, 248, 0.15);
+}
+
+[data-theme="dark"] .spinner {
+  border-color: rgba(255, 255, 255, 0.3);
+  border-top-color: #ffffff;
+}
+
+/* ---------- Icon ---------- */
+.icon {
+  flex-shrink: 0;
+}

@@ -1,0 +1,308 @@
+.container {
+  background: var(--card-bg, #ffffff);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dateSelector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--bg-secondary, #F3F4F6);
+  border-radius: 8px;
+}
+
+.dateSelector svg {
+  color: var(--text-secondary, #6B7280);
+}
+
+.select {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: var(--text-primary, #111827);
+  cursor: pointer;
+  outline: none;
+}
+
+.exportButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.exportBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid var(--border-color, #E5E7EB);
+  background: var(--card-bg, #ffffff);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary, #6B7280);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.exportBtn:hover {
+  background: var(--bg-secondary, #F3F4F6);
+  color: var(--text-primary, #111827);
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border-color, #E5E7EB);
+  padding-bottom: 12px;
+}
+
+.tab {
+  padding: 8px 20px;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary, #6B7280);
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.tab:hover {
+  color: var(--text-primary, #111827);
+  background: var(--bg-secondary, #F3F4F6);
+}
+
+.tab.active {
+  color: #3B82F6;
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.summary {
+  display: flex;
+  gap: 16px;
+}
+
+.summaryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.summaryCard {
+  padding: 20px;
+  background: var(--bg-secondary, #F9FAFB);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summaryCard.danger {
+  background: #FEF2F2;
+}
+
+.summaryCard.warning {
+  background: #FFFBEB;
+}
+
+.summaryCard.success {
+  background: #ECFDF5;
+}
+
+.summaryLabel {
+  font-size: 13px;
+  color: var(--text-secondary, #6B7280);
+}
+
+.summaryValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary, #111827);
+}
+
+.summaryValue.positive {
+  color: #059669;
+}
+
+.summaryValue.negative {
+  color: #DC2626;
+}
+
+.summaryCount {
+  font-size: 12px;
+  color: var(--text-secondary, #6B7280);
+}
+
+.chartWrapper {
+  height: 300px;
+  position: relative;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color, #E5E7EB);
+}
+
+.table th {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary, #6B7280);
+  background: var(--bg-secondary, #F9FAFB);
+}
+
+.table td {
+  font-size: 14px;
+  color: var(--text-primary, #111827);
+}
+
+.table tbody tr:hover {
+  background: var(--bg-hover, #F9FAFB);
+}
+
+.table tfoot td {
+  background: var(--bg-secondary, #F9FAFB);
+  border-top: 2px solid var(--border-color, #E5E7EB);
+}
+
+.positive {
+  color: #059669;
+}
+
+.negative {
+  color: #DC2626;
+}
+
+/* Dark mode */
+[data-theme="dark"] .container {
+  background: var(--card-bg, #1f2937);
+}
+
+[data-theme="dark"] .title {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .dateSelector {
+  background: var(--bg-secondary, #374151);
+}
+
+[data-theme="dark"] .select {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .exportBtn {
+  background: var(--card-bg, #1f2937);
+  border-color: var(--border-color, #4B5563);
+}
+
+[data-theme="dark"] .exportBtn:hover {
+  background: var(--bg-secondary, #374151);
+}
+
+[data-theme="dark"] .tab:hover {
+  background: var(--bg-secondary, #374151);
+}
+
+[data-theme="dark"] .summaryCard {
+  background: var(--bg-secondary, #374151);
+}
+
+[data-theme="dark"] .summaryCard.danger {
+  background: rgba(220, 38, 38, 0.15);
+}
+
+[data-theme="dark"] .summaryCard.warning {
+  background: rgba(217, 119, 6, 0.15);
+}
+
+[data-theme="dark"] .summaryCard.success {
+  background: rgba(16, 185, 129, 0.15);
+}
+
+[data-theme="dark"] .summaryLabel {
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .summaryValue {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .table th {
+  background: var(--bg-secondary, #374151);
+  color: var(--text-secondary, #9CA3AF);
+}
+
+[data-theme="dark"] .table td {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background: var(--bg-hover, #374151);
+}
+
+[data-theme="dark"] .table tfoot td {
+  background: var(--bg-secondary, #374151);
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .summaryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .exportButtons {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,462 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.breadcrumb a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb a:hover {
+  color: var(--color-primary);
+}
+
+.separator {
+  color: var(--color-gray-400);
+}
+
+.current {
+  color: var(--text-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.title {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.printButton {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.printButton:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+/* KPI Grid */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.kpiCard {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dark"] .kpiCard {
+  background-color: var(--bg-secondary);
+}
+
+.kpiIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.kpiContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.kpiLabel {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.kpiValue {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary);
+}
+
+.kpiValue.success {
+  color: var(--color-success);
+}
+
+.kpiValue.primary {
+  color: var(--color-primary);
+}
+
+.kpiValue.info {
+  color: var(--color-info);
+}
+
+.kpiValue.warning {
+  color: var(--color-warning);
+}
+
+.kpiValue.danger {
+  color: var(--color-danger);
+}
+
+/* Semester Selector */
+.semesterSelector {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.semesterSelector label {
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+}
+
+.select {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  min-width: 180px;
+}
+
+[data-theme="dark"] .select {
+  background-color: var(--bg-secondary);
+  border-color: var(--color-gray-600);
+}
+
+/* Report Card */
+.reportCard {
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+[data-theme="dark"] .reportCard {
+  background-color: var(--bg-secondary);
+}
+
+.reportCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-lg);
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+[data-theme="dark"] .reportCardHeader {
+  border-bottom-color: var(--color-gray-700);
+}
+
+.reportCardHeader h2 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.semesterBadge {
+  padding: var(--spacing-xs) var(--spacing-md);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+[data-theme="dark"] .semesterBadge {
+  background-color: rgba(99, 102, 241, 0.2);
+}
+
+/* Table */
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+}
+
+.table th,
+.table td {
+  padding: var(--spacing-md);
+  text-align: center;
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+[data-theme="dark"] .table th,
+[data-theme="dark"] .table td {
+  border-bottom-color: var(--color-gray-700);
+}
+
+.table th {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  font-size: var(--font-size-xs);
+}
+
+[data-theme="dark"] .table th {
+  background-color: var(--bg-tertiary);
+}
+
+.table tbody tr:hover {
+  background-color: var(--bg-secondary);
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.table .subjectName {
+  text-align: left;
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+}
+
+.table .averageScore {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.gradeBadge {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  border-radius: var(--radius-sm);
+  color: white;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-sm);
+}
+
+.table tfoot td {
+  background-color: var(--bg-secondary);
+  font-weight: var(--font-weight-semibold);
+}
+
+[data-theme="dark"] .table tfoot td {
+  background-color: var(--bg-tertiary);
+}
+
+.footerLabel {
+  text-align: left;
+}
+
+.footerGPA {
+  font-size: var(--font-size-lg);
+  color: var(--color-primary);
+}
+
+/* Charts Grid */
+.chartsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.chartCard {
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: var(--spacing-lg);
+}
+
+[data-theme="dark"] .chartCard {
+  background-color: var(--bg-secondary);
+}
+
+.chartTitle {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--spacing-xs);
+}
+
+.chartSubtitle {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin: 0 0 var(--spacing-lg);
+}
+
+.chartContainer {
+  height: 300px;
+}
+
+.chartContainerBar {
+  height: 400px;
+}
+
+/* GPA Widget */
+.gpaWidget {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-xl);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  border-radius: var(--radius-lg);
+  color: white;
+}
+
+.gpaMain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gpaLabel {
+  font-size: var(--font-size-sm);
+  opacity: 0.9;
+}
+
+.gpaValue {
+  font-size: 48px;
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  margin: var(--spacing-sm) 0;
+}
+
+.gpaGrade {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  opacity: 0.9;
+}
+
+.gpaStats {
+  display: flex;
+  gap: var(--spacing-2xl);
+}
+
+.gpaStat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gpaStatValue {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+}
+
+.gpaStatLabel {
+  font-size: var(--font-size-sm);
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .kpiGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .chartsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .kpiGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .gpaWidget {
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+
+  .gpaStats {
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .printButton {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .page {
+    padding: 0;
+  }
+
+  .breadcrumb,
+  .printButton,
+  .semesterSelector,
+  .chartsGrid,
+  .gpaWidget {
+    display: none !important;
+  }
+
+  .kpiGrid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-sm);
+  }
+
+  .kpiCard {
+    box-shadow: none;
+    border: 1px solid var(--color-gray-300);
+  }
+
+  .reportCard {
+    box-shadow: none;
+    border: 1px solid var(--color-gray-300);
+  }
+
+  .table {
+    font-size: var(--font-size-xs);
+  }
+
+  .table th,
+  .table td {
+    padding: var(--spacing-sm);
+  }
+}

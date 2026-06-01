@@ -1,0 +1,353 @@
+.attendanceContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.statCard {
+  background: var(--bg-primary);
+}
+
+.statBody {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.statInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statLabel {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.statValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.contentRow {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 24px;
+}
+
+.chartCard,
+.tableCard,
+.calendarCard {
+  background: var(--bg-primary);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.chartBody {
+  padding: 20px;
+}
+
+.chartWrapper {
+  height: 220px;
+  position: relative;
+}
+
+.legendList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legendLabel {
+  color: var(--text-primary);
+}
+
+.tableBody {
+  padding: 0;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th,
+.table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table th {
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg-hover);
+  white-space: nowrap;
+}
+
+.table tbody tr:hover {
+  background: var(--bg-hover);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.presentCell {
+  color: #22c55e;
+  font-weight: 500;
+}
+
+.absentCell {
+  color: #f43f5e;
+  font-weight: 500;
+}
+
+.lateCell {
+  color: #f59e0b;
+  font-weight: 500;
+}
+
+.monthSelector {
+  display: flex;
+  align-items: center;
+}
+
+.monthSelect {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.monthSelect:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.calendarBody {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.calendarMonth {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.calendarMonthTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.calendarWeekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.calendarDays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.calendarDay {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 36px;
+}
+
+.calendarDay.empty {
+  background: transparent;
+}
+
+.calendarDay.present {
+  background: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+}
+
+.calendarDay.late {
+  background: rgba(245, 158, 11, 0.15);
+  color: #f59e0b;
+}
+
+.calendarDay.absent {
+  background: rgba(244, 63, 94, 0.15);
+  color: #f43f5e;
+}
+
+.calendarLegend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1200px) {
+  .statsRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contentRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .statsRow {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .statBody {
+    padding: 16px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .statValue {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsRow {
+    grid-template-columns: 1fr;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .calendarLegend {
+    gap: 16px;
+  }
+}
+
+[data-theme="dark"] .statCard,
+[data-theme="dark"] .chartCard,
+[data-theme="dark"] .tableCard,
+[data-theme="dark"] .calendarCard {
+  background: var(--dark-bg-primary);
+}
+
+[data-theme="dark"] .cardHeader {
+  border-color: var(--dark-border-color);
+}
+
+[data-theme="dark"] .cardTitle {
+  color: var(--dark-text-primary);
+}
+
+[data-theme="dark"] .statLabel {
+  color: var(--dark-text-secondary);
+}
+
+[data-theme="dark"] .statValue {
+  color: var(--dark-text-primary);
+}
+
+[data-theme="dark"] .table th {
+  background: var(--dark-bg-hover);
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background: var(--dark-bg-hover);
+}
+
+[data-theme="dark"] .table th,
+[data-theme="dark"] .table td {
+  border-color: var(--dark-border-color);
+}
+
+[data-theme="dark"] .calendarWeekdays {
+  color: var(--dark-text-secondary);
+}
+
+[data-theme="dark"] .monthSelect {
+  background: var(--dark-bg-primary);
+  border-color: var(--dark-border-color);
+  color: var(--dark-text-primary);
+}
+
+[data-theme="dark"] .calendarLegend {
+  border-color: var(--dark-border-color);
+}

@@ -1,0 +1,241 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-gray-200);
+}
+
+[data-theme="dark"] .tableWrapper {
+  border-color: var(--color-gray-700);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.table thead {
+  background: var(--bg-secondary);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+[data-theme="dark"] .table thead {
+  background: var(--color-gray-800);
+}
+
+.periodHeader {
+  width: 120px;
+  padding: var(--space-3) var(--space-4);
+  text-align: center;
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+[data-theme="dark"] .periodHeader {
+  border-bottom-color: var(--color-gray-700);
+}
+
+.periodLabel {
+  font-weight: var(--font-semibold);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.dayHeader {
+  padding: var(--space-3) var(--space-4);
+  text-align: center;
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--color-gray-200);
+  border-left: 1px solid var(--color-gray-100);
+}
+
+[data-theme="dark"] .dayHeader {
+  border-bottom-color: var(--color-gray-700);
+  border-left-color: var(--color-gray-700);
+}
+
+.periodCell {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-gray-100);
+  background: var(--bg-secondary);
+  vertical-align: top;
+}
+
+[data-theme="dark"] .periodCell {
+  border-bottom-color: var(--color-gray-700);
+  background: var(--color-gray-800);
+}
+
+.periodInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.periodNumber {
+  font-weight: var(--font-bold);
+  font-size: var(--text-lg);
+  color: var(--color-primary);
+}
+
+.periodTime {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+
+.cell {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--color-gray-100);
+  border-left: 1px solid var(--color-gray-100);
+  vertical-align: top;
+  min-height: 80px;
+}
+
+[data-theme="dark"] .cell {
+  border-bottom-color: var(--color-gray-700);
+  border-left-color: var(--color-gray-700);
+}
+
+.cell.empty {
+  background: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .cell.empty {
+  background: var(--color-gray-800);
+}
+
+.lessonCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  border-left: 3px solid;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.lessonCard:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-md);
+}
+
+.subjectName {
+  font-weight: var(--font-semibold);
+  font-size: var(--text-xs);
+  line-height: 1.2;
+}
+
+.teacherName {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.room {
+  font-size: 10px;
+  color: var(--text-tertiary);
+}
+
+.breakCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 60px;
+}
+
+.breakText {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  font-style: italic;
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-gray-200);
+  flex-wrap: wrap;
+}
+
+[data-theme="dark"] .legend {
+  background: var(--color-gray-800);
+  border-color: var(--color-gray-700);
+}
+
+.legendTitle {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+}
+
+.legendItems {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.legendColor {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-sm);
+}
+
+.legendLabel {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.emptyContainer {
+  padding: var(--space-16);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+@media (max-width: 768px) {
+  .tableWrapper {
+    overflow-x: scroll;
+  }
+
+  .periodCell {
+    width: 60px;
+  }
+
+  .periodTime {
+    display: none;
+  }
+
+  .legend {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .legendItems {
+    gap: var(--space-2);
+  }
+}

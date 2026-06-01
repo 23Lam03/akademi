@@ -1,0 +1,107 @@
+.filterCard {
+  margin-bottom: var(--space-6);
+}
+
+.filterBody {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.filterGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.filterLabel {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.filterSelect {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-family: var(--font-family);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  cursor: pointer;
+  min-width: 180px;
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+[data-theme="dark"] .filterSelect {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-color);
+}
+
+.filterSelect:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.filterStats {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.statItem {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.statItem strong {
+  color: var(--color-primary);
+}
+
+.tableCard {
+  overflow: hidden;
+}
+
+.studentName {
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+.viewButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  border: none;
+  background-color: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.viewButton:hover {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.paginationWrapper {
+  padding: var(--space-6) var(--space-6);
+  border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .filterBody {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filterSelect {
+    width: 100%;
+  }
+}

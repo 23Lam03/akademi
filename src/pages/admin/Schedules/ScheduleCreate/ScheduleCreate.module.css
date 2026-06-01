@@ -1,0 +1,233 @@
+.page {
+  padding: var(--space-6);
+  animation: fadeIn var(--transition-base) ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-6);
+}
+
+.headerLeft {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  transition: all var(--transition-fast);
+  margin-top: 4px;
+}
+
+.backButton:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+.title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin-bottom: var(--space-1);
+}
+
+.breadcrumb {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+
+@media (max-width: 768px) {
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+.label svg {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.required {
+  color: var(--color-danger);
+}
+
+.hint {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.textarea {
+  width: 100%;
+  padding: var(--space-3);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  resize: vertical;
+  min-height: 80px;
+  transition: border-color var(--transition-fast);
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.rowGap {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.actions {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  margin: 0 calc(var(--space-6) * -1);
+  padding: var(--space-4) var(--space-6);
+  background: var(--bg-primary);
+  border-top: 1px solid var(--border-color);
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.actionsContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.actionsHint {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.actionsButtons {
+  display: flex;
+  gap: var(--space-3);
+}
+
+/* Dark mode */
+[data-theme="dark"] .page {
+  background: var(--bg-dark);
+}
+
+[data-theme="dark"] .backButton {
+  background: var(--bg-tertiary-dark);
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .backButton:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+[data-theme="dark"] .title {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .breadcrumb {
+  color: var(--text-muted-dark);
+}
+
+[data-theme="dark"] .label {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .label svg {
+  color: var(--text-muted-dark);
+}
+
+[data-theme="dark"] .textarea {
+  background: var(--bg-secondary-dark);
+  border-color: var(--border-color-dark);
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+[data-theme="dark"] .textarea::placeholder {
+  color: var(--text-muted-dark);
+}
+
+[data-theme="dark"] .actions {
+  background: var(--bg-secondary-dark);
+  border-color: var(--border-color-dark);
+}
+
+[data-theme="dark"] .actionsHint {
+  color: var(--text-muted-dark);
+}

@@ -1,0 +1,360 @@
+.card {
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.title {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.content {
+  padding: var(--space-5);
+}
+
+/* Stats Grid */
+.statsGrid {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr;
+  gap: var(--space-5);
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.totalDays {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  background-color: var(--bg-tertiary);
+  border-radius: var(--radius-xl);
+  min-width: 120px;
+}
+
+.totalNumber {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.totalLabel {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin-top: var(--space-2);
+  text-align: center;
+}
+
+.chartSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chartContainer {
+  width: 140px;
+  height: 140px;
+}
+
+.legendSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  justify-content: center;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+}
+
+.legendDot {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.present .legendDot {
+  background-color: var(--color-success);
+}
+
+.excused .legendDot {
+  background-color: var(--color-warning);
+}
+
+.absent .legendDot {
+  background-color: var(--color-danger);
+}
+
+.legendInfo {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-1);
+  min-width: 60px;
+}
+
+.legendValue {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+}
+
+.legendPercent {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.legendLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+/* Monthly Section */
+.monthlySection {
+  margin-top: var(--space-4);
+}
+
+.sectionTitle {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-3);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.table th {
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  font-weight: var(--font-semibold);
+  color: var(--text-secondary);
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-light);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: var(--space-3) var(--space-4);
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background-color: var(--bg-hover);
+}
+
+.monthCell {
+  font-family: var(--font-family-mono);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.presentCell {
+  color: var(--color-success);
+  font-weight: var(--font-semibold);
+}
+
+.excusedCell {
+  color: var(--color-warning);
+  font-weight: var(--font-semibold);
+}
+
+.absentCell {
+  color: var(--color-danger);
+  font-weight: var(--font-semibold);
+}
+
+.progressBar {
+  display: inline-flex;
+  width: 80px;
+  height: 6px;
+  background-color: var(--bg-tertiary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  vertical-align: middle;
+  margin-right: var(--space-2);
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width var(--transition-base);
+}
+
+.presentFill {
+  background-color: var(--color-success);
+}
+
+.progressText {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  vertical-align: middle;
+}
+
+/* Dark Mode */
+[data-theme="dark"] .card {
+  background-color: var(--bg-secondary);
+}
+
+[data-theme="dark"] .header {
+  border-bottom-color: var(--border-color-dark);
+}
+
+[data-theme="dark"] .iconWrapper {
+  background-color: rgba(129, 140, 248, 0.15);
+  color: var(--color-primary);
+}
+
+[data-theme="dark"] .totalDays {
+  background-color: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .legendItem {
+  background-color: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .tableWrapper {
+  border-color: var(--border-color-dark);
+}
+
+[data-theme="dark"] .table th {
+  background-color: var(--bg-tertiary);
+  border-bottom-color: var(--border-color-dark);
+}
+
+[data-theme="dark"] .table td {
+  border-bottom-color: var(--border-color-dark);
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+[data-theme="dark"] .progressBar {
+  background-color: var(--bg-tertiary);
+}
+
+[data-theme="dark"] .statsGrid {
+  border-bottom-color: var(--border-color-dark);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .totalDays {
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+  }
+
+  .totalNumber {
+    font-size: var(--text-2xl);
+  }
+
+  .totalLabel {
+    margin-top: 0;
+    text-align: left;
+  }
+
+  .chartContainer {
+    width: 120px;
+    height: 120px;
+  }
+
+  .legendSection {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .legendItem {
+    flex: 1;
+    min-width: 140px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-1);
+  }
+
+  .legendInfo {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .content {
+    padding: var(--space-4);
+  }
+
+  .table {
+    font-size: var(--text-xs);
+  }
+
+  .table th,
+  .table td {
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .progressBar {
+    width: 60px;
+  }
+}

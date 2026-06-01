@@ -1,0 +1,286 @@
+.tableWrapper {
+  overflow-x: auto;
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-gray-200);
+}
+
+[data-theme="dark"] .tableWrapper {
+  border-color: var(--color-gray-700);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.table thead {
+  background: var(--bg-secondary);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+[data-theme="dark"] .table thead {
+  background: var(--color-gray-800);
+}
+
+.table th {
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  font-weight: var(--font-semibold);
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--color-gray-200);
+  white-space: nowrap;
+  user-select: none;
+}
+
+[data-theme="dark"] .table th {
+  border-bottom-color: var(--color-gray-700);
+}
+
+.table td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-gray-100);
+  vertical-align: middle;
+}
+
+[data-theme="dark"] .table td {
+  border-bottom-color: var(--color-gray-700);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr {
+  transition: background-color var(--transition-fast);
+}
+
+.table tbody tr:hover {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background: var(--color-gray-800);
+}
+
+.row {
+  cursor: pointer;
+}
+
+.row.selected {
+  background: var(--color-primary-light);
+}
+
+[data-theme="dark"] .row.selected {
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.checkboxCol {
+  width: 40px;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--color-primary);
+}
+
+.sortable {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  transition: color var(--transition-fast);
+}
+
+.sortable:hover {
+  color: var(--color-primary);
+}
+
+.sorted {
+  color: var(--color-primary);
+}
+
+.sortIcon {
+  flex-shrink: 0;
+  opacity: 0.5;
+}
+
+.sortActive {
+  opacity: 1;
+}
+
+.codeCell {
+  font-family: var(--font-family-mono);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+}
+
+.nameCell {
+  font-weight: var(--font-medium);
+}
+
+.teacherCell {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.avatarWrapper {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatarInitials {
+  color: white;
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+}
+
+.teacherName {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actionsCol {
+  width: 120px;
+}
+
+.actionsCell {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.actionBtn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.actionBtn:hover {
+  background: var(--bg-tertiary);
+  color: var(--color-primary);
+}
+
+[data-theme="dark"] .actionBtn:hover {
+  background: var(--color-gray-700);
+}
+
+.deleteBtn:hover {
+  color: var(--color-danger);
+}
+
+.skeletonRow td {
+  padding: var(--space-3) var(--space-4);
+}
+
+.skeletonCheckbox {
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(90deg, var(--color-gray-200) 25%, var(--color-gray-100) 50%, var(--color-gray-200) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+
+[data-theme="dark"] .skeletonCheckbox {
+  background: linear-gradient(90deg, var(--color-gray-700) 25%, var(--color-gray-600) 50%, var(--color-gray-700) 75%);
+  background-size: 200% 100%;
+}
+
+.skeletonAvatar {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(90deg, var(--color-gray-200) 25%, var(--color-gray-100) 50%, var(--color-gray-200) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-full);
+}
+
+[data-theme="dark"] .skeletonAvatar {
+  background: linear-gradient(90deg, var(--color-gray-700) 25%, var(--color-gray-600) 50%, var(--color-gray-700) 75%);
+  background-size: 200% 100%;
+}
+
+.skeletonText {
+  height: 16px;
+  background: linear-gradient(90deg, var(--color-gray-200) 25%, var(--color-gray-100) 50%, var(--color-gray-200) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+
+[data-theme="dark"] .skeletonText {
+  background: linear-gradient(90deg, var(--color-gray-700) 25%, var(--color-gray-600) 50%, var(--color-gray-700) 75%);
+  background-size: 200% 100%;
+}
+
+.skeletonActions {
+  width: 80px;
+  height: 32px;
+  background: linear-gradient(90deg, var(--color-gray-200) 25%, var(--color-gray-100) 50%, var(--color-gray-200) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-md);
+}
+
+[data-theme="dark"] .skeletonActions {
+  background: linear-gradient(90deg, var(--color-gray-700) 25%, var(--color-gray-600) 50%, var(--color-gray-700) 75%);
+  background-size: 200% 100%;
+}
+
+.emptyContainer {
+  padding: var(--space-16);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  .table th,
+  .table td {
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .teacherName {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .table th:nth-child(7),
+  .table td:nth-child(7),
+  .table th:nth-child(8),
+  .table td:nth-child(8) {
+    display: none;
+  }
+}

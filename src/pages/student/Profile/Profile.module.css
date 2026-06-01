@@ -1,0 +1,124 @@
+.profile {
+  display: flex;
+  flex-direction: column;
+}
+
+.profileGrid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--space-6);
+}
+
+.infoCard {
+  height: fit-content;
+}
+
+.avatarSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--bg-tertiary);
+  margin-bottom: var(--space-4);
+}
+
+.avatar {
+  width: 120px !important;
+  height: 120px !important;
+  font-size: 48px !important;
+  margin-bottom: var(--space-3);
+}
+
+.name {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+}
+
+.classLabel {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.infoLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.infoValue {
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+.editCard {
+  height: fit-content;
+}
+
+.editForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+}
+
+.viewForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.viewItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--bg-page);
+}
+
+.viewItem:last-of-type {
+  border-bottom: none;
+}
+
+.viewLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.viewValue {
+  font-size: var(--text-base);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+.viewActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: var(--space-3);
+}
+
+@media (max-width: 992px) {
+  .profileGrid {
+    grid-template-columns: 1fr;
+  }
+}

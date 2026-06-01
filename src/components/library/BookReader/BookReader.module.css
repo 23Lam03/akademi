@@ -1,0 +1,371 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 24px;
+  backdrop-filter: blur(4px);
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal {
+  width: 100%;
+  max-width: 1000px;
+  max-height: 90vh;
+  background: var(--card-bg, #ffffff);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-color, #E5E7EB);
+  background: var(--bg-secondary, #F9FAFB);
+}
+
+.headerInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.headerInfo svg {
+  color: #4F46E5;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0;
+  max-width: 500px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.type {
+  font-size: 12px;
+  font-weight: 500;
+  color: #4F46E5;
+  background: rgba(79, 70, 229, 0.1);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.closeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-secondary, #6B7280);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.closeBtn:hover {
+  background: var(--bg-hover, #F3F4F6);
+  color: var(--text-primary, #111827);
+}
+
+/* Content */
+.content {
+  flex: 1;
+  overflow: auto;
+  padding: 24px;
+}
+
+/* PDF Viewer */
+.pdfViewer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 500px;
+}
+
+.pdfPlaceholder {
+  text-align: center;
+  padding: 48px;
+  border: 2px dashed var(--border-color, #E5E7EB);
+  border-radius: 12px;
+  max-width: 600px;
+}
+
+.pdfPlaceholder svg {
+  color: #4F46E5;
+  margin-bottom: 16px;
+}
+
+.pdfPlaceholder h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0 0 8px 0;
+}
+
+.documentInfo {
+  font-size: 14px;
+  color: var(--text-secondary, #6B7280);
+  margin: 0 0 16px 0;
+}
+
+.documentDesc {
+  font-size: 14px;
+  color: var(--text-secondary, #6B7280);
+  margin: 0 0 24px 0;
+  line-height: 1.6;
+}
+
+.pdfControls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.pdfControlBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border-color, #E5E7EB);
+  border-radius: 8px;
+  background: var(--card-bg, #ffffff);
+  color: var(--text-secondary, #6B7280);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pdfControlBtn:hover {
+  border-color: #4F46E5;
+  color: #4F46E5;
+}
+
+.noticeMessage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #FEF3C7;
+  color: #D97706;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.noticeMessage svg {
+  flex-shrink: 0;
+  color: #D97706;
+}
+
+/* Video Player */
+.videoPlayer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 500px;
+}
+
+.videoPlaceholder {
+  text-align: center;
+  padding: 48px;
+  background: #1f2937;
+  border-radius: 12px;
+  max-width: 800px;
+  width: 100%;
+  position: relative;
+}
+
+.videoPlaceholder svg {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.playButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(79, 70, 229, 0.9);
+  color: white;
+  margin: 24px auto;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.playButton:hover {
+  background: #4F46E5;
+  transform: scale(1.1);
+}
+
+.videoPlaceholder p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 16px;
+  margin: 0;
+}
+
+.videoInfo {
+  display: block;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-top: 1px solid var(--border-color, #E5E7EB);
+  background: var(--bg-secondary, #F9FAFB);
+}
+
+.meta {
+  display: flex;
+  gap: 24px;
+  font-size: 13px;
+  color: var(--text-secondary, #6B7280);
+}
+
+.downloadBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #4F46E5;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.downloadBtn:hover {
+  background: #4338CA;
+}
+
+.downloadBtn svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Dark Mode */
+[data-theme="dark"] .modal {
+  background: var(--card-bg, #1f2937);
+}
+
+[data-theme="dark"] .header {
+  background: #374151;
+  border-color: var(--border-color, #4B5563);
+}
+
+[data-theme="dark"] .title {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .closeBtn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .pdfPlaceholder {
+  border-color: var(--border-color, #4B5563);
+}
+
+[data-theme="dark"] .pdfPlaceholder h3 {
+  color: var(--text-primary, #F9FAFB);
+}
+
+[data-theme="dark"] .pdfControlBtn {
+  background: var(--card-bg, #1f2937);
+  border-color: var(--border-color, #4B5563);
+}
+
+[data-theme="dark"] .footer {
+  background: #374151;
+  border-color: var(--border-color, #4B5563);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .overlay {
+    padding: 16px;
+  }
+
+  .modal {
+    max-height: 95vh;
+  }
+
+  .header {
+    padding: 12px 16px;
+  }
+
+  .title {
+    font-size: 16px;
+    max-width: 250px;
+  }
+
+  .content {
+    padding: 16px;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .meta {
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .downloadBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}

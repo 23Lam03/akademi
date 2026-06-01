@@ -1,0 +1,329 @@
+.container {
+  background: var(--bg-primary);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  background: var(--bg-secondary);
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-secondary);
+}
+
+.table tbody tr:hover {
+  background: var(--bg-secondary);
+}
+
+.table tbody tr.selected {
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+
+.sortable:hover {
+  color: var(--primary-color);
+}
+
+.checkboxCol {
+  width: 40px;
+}
+
+.code {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: monospace;
+}
+
+.name {
+  font-weight: 500;
+  color: var(--text-primary);
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.typeClassroom {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.typeComputerLab {
+  background: #F3E8FF;
+  color: #7C3AED;
+}
+
+.typeLaboratory {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.typeLibrary {
+  background: #FFFBEB;
+  color: #D97706;
+}
+
+.typeAuditorium {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+.typeGym {
+  background: #FFF7ED;
+  color: #EA580C;
+}
+
+.typeCafeteria {
+  background: #F0FDF4;
+  color: #16A34A;
+}
+
+.typeOffice {
+  background: #F9FAFB;
+  color: #6B7280;
+}
+
+.typeOther {
+  background: #F3F4F6;
+  color: #6B7280;
+}
+
+.statusAvailable {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.statusOccupied {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.statusMaintenance {
+  background: #FFFBEB;
+  color: #D97706;
+}
+
+.statusClosed {
+  background: #F3F4F6;
+  color: #6B7280;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.actionBtn:hover {
+  background: var(--bg-secondary);
+  color: var(--primary-color);
+}
+
+.actionBtn.deleteBtn:hover {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-top: 1px solid var(--border-light);
+}
+
+.pageInfo {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.pageButtons {
+  display: flex;
+  gap: 4px;
+}
+
+.pageBtn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pageBtn:hover:not(:disabled) {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.pageBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pageBtn.activePage {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: white;
+}
+
+/* Empty State */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  color: var(--text-secondary);
+}
+
+.empty svg {
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.empty p {
+  font-size: 15px;
+}
+
+/* Loading Skeleton */
+.skeleton {
+  padding: 16px;
+}
+
+.skeletonRow {
+  height: 48px;
+  background: linear-gradient(90deg, var(--bg-secondary) 25%, var(--bg-tertiary) 50%, var(--bg-secondary) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Dark mode */
+[data-theme="dark"] .container {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .typeClassroom {
+  background: rgba(37, 99, 235, 0.15);
+  color: #60A5FA;
+}
+
+[data-theme="dark"] .typeComputerLab {
+  background: rgba(124, 58, 237, 0.15);
+  color: #A78BFA;
+}
+
+[data-theme="dark"] .typeLaboratory {
+  background: rgba(5, 150, 105, 0.15);
+  color: #34D399;
+}
+
+[data-theme="dark"] .typeLibrary {
+  background: rgba(217, 119, 6, 0.15);
+  color: #FBBF24;
+}
+
+[data-theme="dark"] .typeAuditorium {
+  background: rgba(220, 38, 38, 0.15);
+  color: #F87171;
+}
+
+[data-theme="dark"] .typeGym {
+  background: rgba(234, 88, 12, 0.15);
+  color: #FB923C;
+}
+
+[data-theme="dark"] .typeCafeteria {
+  background: rgba(22, 163, 74, 0.15);
+  color: #4ADE80;
+}
+
+[data-theme="dark"] .typeOffice,
+[data-theme="dark"] .typeOther {
+  background: rgba(107, 114, 128, 0.15);
+  color: #9CA3AF;
+}
+
+[data-theme="dark"] .statusAvailable {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34D399;
+}
+
+[data-theme="dark"] .statusOccupied {
+  background: rgba(37, 99, 235, 0.15);
+  color: #60A5FA;
+}
+
+[data-theme="dark"] .statusMaintenance {
+  background: rgba(217, 119, 6, 0.15);
+  color: #FBBF24;
+}
+
+[data-theme="dark"] .statusClosed {
+  background: rgba(107, 114, 128, 0.15);
+  color: #9CA3AF;
+}
+
+[data-theme="dark"] .actionBtn.deleteBtn:hover {
+  background: rgba(220, 38, 38, 0.15);
+  color: #F87171;
+}

@@ -1,0 +1,196 @@
+.legendCard {
+  margin-bottom: var(--spacing-lg);
+}
+
+.legendBody {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-lg);
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xl);
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.legendDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--color-primary-light);
+  border: 2px solid var(--color-primary);
+}
+
+.todayDot {
+  background-color: var(--color-primary);
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xl);
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.summary strong {
+  color: var(--color-primary);
+}
+
+.scheduleCard {
+  overflow: hidden;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.table th,
+.table td {
+  border: 1px solid var(--border-color);
+  padding: var(--spacing-md);
+  text-align: center;
+  vertical-align: top;
+}
+
+.periodHeader {
+  width: 60px;
+  background-color: var(--bg-tertiary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+}
+
+.timeHeader {
+  width: 120px;
+  background-color: var(--bg-tertiary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+}
+
+.dayHeader {
+  background-color: var(--bg-tertiary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+  padding: var(--spacing-lg) var(--spacing-md);
+}
+
+.todayHeader {
+  background-color: var(--color-primary);
+  color: var(--text-inverse);
+}
+
+.periodCell {
+  background-color: var(--bg-tertiary);
+}
+
+.periodNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--text-inverse);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-sm);
+}
+
+.timeCell {
+  background-color: var(--bg-tertiary);
+  text-align: left;
+}
+
+.timeText {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}
+
+.periodRow:hover {
+  background-color: var(--bg-hover);
+}
+
+.scheduleCell {
+  min-height: 80px;
+  background-color: var(--color-white);
+}
+
+[data-theme="dark"] .scheduleCell {
+  background-color: var(--bg-card);
+}
+
+.todayCell {
+  background-color: rgba(79, 70, 229, 0.05);
+}
+
+[data-theme="dark"] .todayCell {
+  background-color: rgba(79, 70, 229, 0.1);
+}
+
+.classCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm);
+  background-color: var(--color-primary-light);
+  border-radius: var(--border-radius-md);
+  border-left: 3px solid var(--color-primary);
+}
+
+[data-theme="dark"] .classCard {
+  background-color: var(--color-primary-dark);
+}
+
+.classSubject {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+}
+
+[data-theme="dark"] .classSubject {
+  color: var(--color-primary-light);
+}
+
+.className {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+}
+
+.classRoom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}
+
+.emptyCell {
+  color: var(--text-muted);
+  font-size: var(--font-size-lg);
+}
+
+@media (max-width: 768px) {
+  .legendBody {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

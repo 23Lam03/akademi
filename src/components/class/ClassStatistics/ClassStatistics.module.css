@@ -1,0 +1,163 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.kpiCard {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-gray-200);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.kpiCard:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+[data-theme="dark"] .kpiCard {
+  background: var(--color-gray-800);
+  border-color: var(--color-gray-700);
+}
+
+.kpiIcon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-xl);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.kpiIcon.gender {
+  background: #FCE7F3;
+  color: #EC4899;
+}
+
+[data-theme="dark"] .kpiIcon.gender {
+  background: rgba(236, 72, 153, 0.2);
+}
+
+.kpiIcon.score {
+  background: #D1FAE5;
+  color: #10B981;
+}
+
+[data-theme="dark"] .kpiIcon.score {
+  background: rgba(16, 185, 129, 0.2);
+}
+
+.kpiIcon.attendance {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+[data-theme="dark"] .kpiIcon.attendance {
+  background: rgba(217, 119, 6, 0.2);
+}
+
+.kpiInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.kpiValue {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.kpiLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.chartsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.chartCard {
+  background: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-gray-200);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+}
+
+[data-theme="dark"] .chartCard {
+  background: var(--color-gray-800);
+  border-color: var(--color-gray-700);
+}
+
+.chartCard.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.chartTitle {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.chartContainer {
+  height: 250px;
+  position: relative;
+}
+
+.chartContainerLarge {
+  height: 300px;
+  position: relative;
+}
+
+.emptyContainer {
+  padding: var(--space-16);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+@media (max-width: 1200px) {
+  .kpiGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .kpiGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .chartsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .chartCard.fullWidth {
+    grid-column: 1;
+  }
+
+  .kpiCard {
+    flex-direction: column;
+    text-align: center;
+  }
+}

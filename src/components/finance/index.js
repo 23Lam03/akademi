@@ -1,0 +1,11 @@
+export { default as FinanceDashboard } from './FinanceDashboard';
+export { default as RevenueChart } from './RevenueChart';
+export { default as ExpenseChart } from './ExpenseChart';
+export { default as PaymentTable } from './PaymentTable';
+export { default as InvoiceTable } from './InvoiceTable';
+export { default as ReceiptTable } from './ReceiptTable';
+export { default as ScholarshipTable } from './ScholarshipTable';
+export { default as DiscountTable } from './DiscountTable';
+export { default as DebtTable } from './DebtTable';
+export { default as FinancialReports } from './FinancialReports';
+export { default as TuitionSummary } from './TuitionSummary';

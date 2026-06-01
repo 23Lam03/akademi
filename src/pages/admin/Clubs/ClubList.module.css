@@ -1,0 +1,330 @@
+.container {
+  padding: var(--space-6);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-6);
+}
+
+.title {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: var(--text-base);
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.breadcrumb span:first-child {
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb span:first-child:hover {
+  color: var(--color-primary);
+}
+
+.separator {
+  color: var(--color-gray-300);
+}
+
+.kpiRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.kpiCard {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+
+.kpiIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+}
+
+.kpiContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.kpiValue {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.kpiLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-top: var(--space-1);
+}
+
+.filters {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.filterSelect {
+  padding: var(--space-3);
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-width: 180px;
+}
+
+.filterSelect:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.tableContainer {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  padding: var(--space-4);
+  text-align: left;
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-secondary);
+  background: var(--color-gray-50);
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.table td {
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--color-gray-100);
+  vertical-align: middle;
+}
+
+.table tbody tr {
+  transition: background var(--transition-fast);
+}
+
+.table tbody tr:hover {
+  background: var(--bg-hover);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.clubInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.clubAvatar {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: var(--font-bold);
+  flex-shrink: 0;
+}
+
+.clubDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.clubName {
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+.clubLocation {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.advisor {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.members {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.memberCount {
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+}
+
+.memberMax {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+}
+
+.schedule {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--text-sm);
+}
+
+.scheduleTime {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.actionBtn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-gray-100);
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.actionBtn:hover {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.emptyState {
+  text-align: center;
+  padding: var(--space-10) !important;
+  color: var(--text-tertiary);
+}
+
+.paginationWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-6);
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--color-gray-200);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Dark mode */
+[data-theme="dark"] .title,
+[data-theme="dark"] .kpiValue,
+[data-theme="dark"] .clubName,
+[data-theme="dark"] .memberCount {
+  color: var(--dark-text-primary);
+}
+
+[data-theme="dark"] .subtitle,
+[data-theme="dark"] .kpiLabel,
+[data-theme="dark"] .clubLocation,
+[data-theme="dark"] .advisor,
+[data-theme="dark"] .scheduleTime {
+  color: var(--dark-text-secondary);
+}
+
+[data-theme="dark"] .kpiCard,
+[data-theme="dark"] .tableContainer {
+  background: var(--dark-bg-card);
+  border: 1px solid var(--dark-border-color);
+}
+
+[data-theme="dark"] .table th {
+  background: var(--dark-bg-secondary);
+  border-bottom-color: var(--dark-border-color);
+}
+
+[data-theme="dark"] .table td {
+  border-bottom-color: var(--dark-border-color);
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background: var(--dark-bg-hover);
+}
+
+[data-theme="dark"] .filterSelect {
+  background: var(--dark-bg-secondary);
+  border-color: var(--dark-border-color);
+  color: var(--dark-text-primary);
+}
+
+[data-theme="dark"] .actionBtn {
+  background: var(--dark-bg-secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .kpiRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .filterSelect {
+    width: 100%;
+  }
+}

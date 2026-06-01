@@ -1,0 +1,381 @@
+.page {
+  padding: var(--space-6);
+  animation: fadeIn var(--transition-base) ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-6);
+}
+
+.title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin-bottom: var(--space-1);
+}
+
+.breadcrumb {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.headerActions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+/* Stats Grid */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+@media (max-width: 1200px) {
+  .statsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statCard {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.statIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.statIcon.critical {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+.statIcon.medium {
+  background: rgba(59, 130, 246, 0.1);
+  color: #3b82f6;
+}
+
+.statIcon.resolved {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.statIcon.pending {
+  background: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+}
+
+.statContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.statValue {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+}
+
+.statLabel {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+/* Charts Section */
+.chartsSection {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+@media (max-width: 768px) {
+  .chartsSection {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chartCard {
+  padding: var(--space-5);
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.chartTitle {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.chartContainer {
+  position: relative;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Filter Section */
+.filterSection {
+  margin-bottom: var(--space-6);
+  padding: var(--space-4);
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.filterSelect {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  cursor: pointer;
+  min-width: 160px;
+}
+
+.filterSelect:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+/* Table Section */
+.tableSection {
+  margin-bottom: var(--space-6);
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Pagination Section */
+.paginationSection {
+  display: flex;
+  justify-content: center;
+}
+
+/* Suggestion Modal */
+.suggestionContent {
+  padding: var(--space-4);
+}
+
+.conflictInfo {
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.conflictInfo h4 {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.conflictInfo p {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.suggestionList {
+  margin-bottom: var(--space-4);
+}
+
+.suggestionList h5 {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-3) 0;
+}
+
+.suggestionItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-3);
+  margin-bottom: var(--space-2);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  text-align: left;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.suggestionItem:hover {
+  background: var(--color-primary-light);
+}
+
+.suggestionIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.suggestionText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.suggestionLabel {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+.suggestionDesc {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.suggestionActions {
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--space-4);
+  border-top: 1px solid var(--border-color);
+}
+
+/* Dark mode */
+[data-theme="dark"] .page {
+  background: var(--bg-dark);
+}
+
+[data-theme="dark"] .title {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .breadcrumb {
+  color: var(--text-muted-dark);
+}
+
+[data-theme="dark"] .statCard {
+  background: var(--bg-secondary-dark);
+}
+
+[data-theme="dark"] .statValue {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .statLabel {
+  color: var(--text-muted-dark);
+}
+
+[data-theme="dark"] .chartCard {
+  background: var(--bg-secondary-dark);
+}
+
+[data-theme="dark"] .chartTitle {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .filterSection {
+  background: var(--bg-secondary-dark);
+}
+
+[data-theme="dark"] .filterSelect {
+  background: var(--bg-tertiary-dark);
+  border-color: var(--border-color-dark);
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .tableSection {
+  background: var(--bg-secondary-dark);
+}
+
+[data-theme="dark"] .conflictInfo {
+  border-color: var(--border-color-dark);
+}
+
+[data-theme="dark"] .conflictInfo h4 {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .conflictInfo p {
+  color: var(--text-secondary-dark);
+}
+
+[data-theme="dark"] .suggestionList h5 {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .suggestionItem {
+  background: var(--bg-tertiary-dark);
+}
+
+[data-theme="dark"] .suggestionItem:hover {
+  background: rgba(59, 130, 246, 0.15);
+}
+
+[data-theme="dark"] .suggestionIcon {
+  background: rgba(59, 130, 246, 0.15);
+}
+
+[data-theme="dark"] .suggestionLabel {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .suggestionDesc {
+  color: var(--text-muted-dark);
+}
+
+[data-theme="dark"] .suggestionActions {
+  border-color: var(--border-color-dark);
+}

@@ -1,0 +1,28 @@
+// mockPublishers.js - 22 publishers
+
+export const mockPublishers = [
+  { id: 'pub001', name: 'Nhà Xuất Bản Trẻ', address: '161B Lý Chính Thắng, Quận 3, TP.HCM', email: 'contact@nxbtre.edu.vn', phone: '028-3932-1618', website: 'https://nxbtre.edu.vn', bookCount: 156, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub002', name: 'Nhà Xuất Bản Tổng Hợp TP.HCM', address: '62 Nguyễn Thị Minh Khai, Quận 1, TP.HCM', email: 'info@nxbtonghop.edu.vn', phone: '028-3822-5934', website: 'https://nxbtonghop.com.vn', bookCount: 234, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub003', name: 'Nhà Xuất Bản Văn Học', address: '75 Phan Huy Ích, Quận Tân Bình, TP.HCM', email: 'contact@nxbvanhoc.edu.vn', phone: '028-3818-1234', website: 'https://nxbvanhoc.com.vn', bookCount: 189, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub004', name: 'Nhà Xuất Bản Kim Đồng', address: '55 Quang Trung, Quận Hai Bà Trưng, Hà Nội', email: 'info@nxbkimdong.edu.vn', phone: '024-3944-2345', website: 'https://nxbkimdong.com.vn', bookCount: 312, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub005', name: 'Nhà Xuất Bản Hội Nhà Văn', address: '65 Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội', email: 'nxbhnv@vnn.vn', phone: '024-3825-2345', website: 'https://nxbhnv.com.vn', bookCount: 145, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub006', name: 'Nhà Xuất Bản Khoa Học & Kỹ Thuật', address: '70 Trần Đại Nghĩa, Quận Hai Bà Trưng, Hà Nội', email: 'contact@nxbkhtk.edu.vn', phone: '024-3868-4567', website: 'https://nxbkhtk.edu.vn', bookCount: 198, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub007', name: 'Nhà Xuất Bản Tri Thức', address: '15 Nguyễn Bỉnh Khiêm, Quận Hai Bà Trưng, Hà Nội', email: 'info@nxbtriethuc.com.vn', phone: '024-3628-5678', website: 'https://nxbtriethuc.com.vn', bookCount: 167, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub008', name: 'Nhà Xuất Bản Đại Học Quốc Gia Hà Nội', address: '16 Đại Cồ Việt, Quận Hai Bà Trưng, Hà Nội', email: 'contact@nxbdhqghn.edu.vn', phone: '024-3628-1234', website: 'https://nxbdhqghn.com.vn', bookCount: 234, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub009', name: 'Nhà Xuất Bản Đại Học Quốc Gia TP.HCM', address: '268 Lý Thường Kiệt, Quận 10, TP.HCM', email: 'info@nxbdhqhcm.edu.vn', phone: '028-3864-5678', website: 'https://nxbdhqhcm.edu.vn', bookCount: 289, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub010', name: 'Nhà Xuất Bản Giáo Dục Việt Nam', address: '81 Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội', email: 'contact@nxbgdvn.edu.vn', phone: '024-3941-2345', website: 'https://nxbgdvn.edu.vn', bookCount: 456, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub011', name: 'Nhà Xuất Bản Giáo Dục', address: '81 Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội', email: 'info@nxbgd.edu.vn', phone: '024-3941-2345', website: 'https://nxbgd.edu.vn', bookCount: 512, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub012', name: 'Nhà Xuất Bản Bách Khoa Hà Nội', address: 'Đại học Bách Khoa Hà Nội, quận Hai Bà Trưng, Hà Nội', email: 'nxbbkhn@gmail.com', phone: '024-3869-2345', website: 'https://nxbbkhn.edu.vn', bookCount: 178, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub013', name: 'Nhà Xuất Bản Đại Học Sư Phạm', address: '136 Đường Trần Phú, Quận Hà Đông, Hà Nội', email: 'contact@nxbdhsp.edu.vn', phone: '024-3351-4567', website: 'https://nxbdhsp.edu.vn', bookCount: 145, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub014', name: 'Nhà Xuất Bản Đại Học Quốc Gia', address: '16 Đại Cồ Việt, Quận Hai Bà Trưng, Hà Nội', email: 'info@nxbdhqg.vn', phone: '024-3628-9012', website: 'https://nxbdhqg.edu.vn', bookCount: 234, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub015', name: 'Nhà Xuất Bản Khoa Học Tự Nhiên', address: '18 Hoàng Quốc Việt, Quận Cầu Giấy, Hà Nội', email: 'contact@nxbkhtn.edu.vn', phone: '024-3791-2345', website: 'https://nxbkhtn.edu.vn', bookCount: 156, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub016', name: 'Nhà Xuất Bản Vật Lý', address: '170 Nguyễn Trãi, Quận Thanh Xuân, Hà Nội', email: 'nxbvatly@gmail.com', phone: '024-3856-7890', website: 'https://nxbvatly.edu.vn', bookCount: 89, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub017', name: 'Nhà Xuất Bản Hóa Học', address: '14 Nguyễn Tất, Quận Nam Từ Liêm, Hà Nội', email: 'contact@nxbhoahoc.edu.vn', phone: '024-3767-2345', website: 'https://nxbhoahoc.edu.vn', bookCount: 67, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub018', name: 'Nhà Xuất Bản Tủ Sách Ôn Luyện', address: '45 Đường Láng, Quận Đống Đa, Hà Nội', email: 'info@tusanh.onluyen.vn', phone: '024-3577-8901', website: 'https://onluyen.vn', bookCount: 234, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub019', name: 'Nhà Xuất Bản Sinh Học', address: '185 Giải Phóng, Quận Đống Đa, Hà Nội', email: 'nxbsinhhoc@vnn.vn', phone: '024-3869-1234', website: 'https://nxbsinhhoc.edu.vn', bookCount: 78, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub020', name: 'Cambridge University Press', address: 'University Printing House, Cambridge, CB2 8BS, UK', email: 'info@cambridge.org', phone: '+44-1223-312393', website: 'https://cambridge.org', bookCount: 1256, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub021', name: 'Oxford University Press', address: 'Great Clarendon Street, Oxford, OX2 6DP, UK', email: 'global.education@oup.com', phone: '+44-1865-353700', website: 'https://oup.com', bookCount: 1890, createdAt: '2023-01-01T00:00:00Z' },
+  { id: 'pub022', name: 'Pearson Education', address: '80 Strand, London, WC2R 0RL, UK', email: 'info@pearson.com', phone: '+44-20-7010-2000', website: 'https://pearson.com', bookCount: 2156, createdAt: '2023-01-01T00:00:00Z' },
+];
+
+export default mockPublishers;

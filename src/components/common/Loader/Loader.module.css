@@ -1,0 +1,108 @@
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-6);
+}
+
+.fullPage {
+  position: fixed;
+  inset: 0;
+  background-color: var(--bg-page);
+  z-index: 9999;
+  padding: 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spinner {
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.spinnerXs {
+  width: 16px;
+  height: 16px;
+  border-width: 2px;
+  border-color: var(--border-color);
+  border-top-color: var(--color-primary);
+}
+
+.spinnerSm {
+  width: 20px;
+  height: 20px;
+  border-width: 2px;
+  border-color: var(--border-color);
+  border-top-color: var(--color-primary);
+}
+
+.spinnerMd {
+  width: 32px;
+  height: 32px;
+  border-width: 3px;
+  border-color: var(--border-color);
+  border-top-color: var(--color-primary);
+}
+
+.spinnerLg {
+  width: 48px;
+  height: 48px;
+  border-width: 4px;
+  border-color: var(--border-color);
+  border-top-color: var(--color-primary);
+}
+
+.spinnerXl {
+  width: 64px;
+  height: 64px;
+  border-width: 5px;
+  border-color: var(--border-color);
+  border-top-color: var(--color-primary);
+}
+
+.text {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin: 0;
+  text-align: center;
+}
+
+/* ---------- Page Loader ---------- */
+.pageLoader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+}
+
+.pageLoaderContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.logoSpinner {
+  animation: spin 1.2s linear infinite;
+}
+
+.pageLoaderText {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ---------- Dark Mode ---------- */
+[data-theme="dark"] .spinnerXs,
+[data-theme="dark"] .spinnerSm,
+[data-theme="dark"] .spinnerMd,
+[data-theme="dark"] .spinnerLg,
+[data-theme="dark"] .spinnerXl {
+  border-color: var(--border-color);
+  border-top-color: var(--color-primary);
+}

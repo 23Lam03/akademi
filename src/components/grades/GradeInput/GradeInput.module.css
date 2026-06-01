@@ -1,0 +1,252 @@
+.container {
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0;
+}
+
+[data-theme="dark"] .title {
+  color: var(--text-primary, #f9fafb);
+}
+
+.rowCount {
+  font-size: 14px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border-color, #e5e7eb);
+  background: var(--card-bg, #ffffff);
+}
+
+[data-theme="dark"] .tableWrapper {
+  border-color: var(--border-color, #374151);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  background: var(--bg-secondary, #f9fafb);
+  color: var(--text-secondary, #6b7280);
+  font-weight: 600;
+  text-align: center;
+  padding: 12px 8px;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+}
+
+[data-theme="dark"] .table th {
+  background: var(--bg-secondary, #1f2937);
+  color: var(--text-secondary, #9ca3af);
+  border-bottom-color: var(--border-color, #374151);
+}
+
+.table td {
+  padding: 8px;
+  border-bottom: 1px solid var(--border-color, #f3f4f6);
+  color: var(--text-primary, #111827);
+}
+
+[data-theme="dark"] .table td {
+  border-bottom-color: var(--border-color, #374151);
+  color: var(--text-primary, #f9fafb);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background: var(--hover-bg, #f9fafb);
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background: var(--hover-bg, #1f2937);
+}
+
+.sttCell {
+  width: 50px;
+  text-align: center;
+  color: var(--text-secondary, #6b7280);
+  font-size: 13px;
+}
+
+.studentCell {
+  min-width: 180px;
+  text-align: left;
+}
+
+.studentInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.studentName {
+  font-weight: 500;
+}
+
+.studentCode {
+  font-size: 12px;
+  color: var(--text-secondary, #6b7280);
+  font-family: 'Monaco', 'Menlo', monospace;
+}
+
+.scoreCell {
+  width: 80px;
+  text-align: center;
+}
+
+.scoreInput {
+  width: 100%;
+  padding: 8px 4px;
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 4px;
+  font-size: 14px;
+  text-align: center;
+  background: var(--card-bg, #ffffff);
+  color: var(--text-primary, #111827);
+  transition: border-color 0.15s ease;
+}
+
+[data-theme="dark"] .scoreInput {
+  background: var(--bg-secondary, #374151);
+  border-color: var(--border-color, #4b5563);
+  color: var(--text-primary, #f9fafb);
+}
+
+.scoreInput:focus {
+  outline: none;
+  border-color: var(--primary-color, #4f46e5);
+}
+
+.scoreInput::placeholder {
+  color: var(--text-secondary, #9ca3af);
+  font-size: 12px;
+}
+
+.scoreInput::-webkit-outer-spin-button,
+.scoreInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.avgCell {
+  width: 60px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.avgValue {
+  color: var(--primary-color, #4f46e5);
+}
+
+.gradeCell {
+  width: 60px;
+  text-align: center;
+}
+
+.gradeBadge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.gradeA {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.gradeB {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.gradeC {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.gradeD {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.gradeF {
+  background: #fecaca;
+  color: #b91c1c;
+}
+
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+  color: var(--text-secondary, #6b7280);
+}
+
+@media (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .headerRight {
+    width: 100%;
+  }
+
+  .headerRight button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .table {
+    font-size: 12px;
+  }
+
+  .table th,
+  .table td {
+    padding: 6px 4px;
+  }
+
+  .studentCell {
+    min-width: 140px;
+  }
+
+  .scoreCell {
+    width: 60px;
+  }
+
+  .scoreInput {
+    padding: 6px 2px;
+    font-size: 12px;
+  }
+}

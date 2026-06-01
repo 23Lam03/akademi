@@ -1,0 +1,362 @@
+.page {
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.headerRight {
+  display: flex;
+  gap: 12px;
+}
+
+.notFound {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.notFound h2 {
+  margin-bottom: 20px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mainInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.borrowingHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary, #1a1a2e);
+  margin: 0 0 4px 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--text-secondary, #6b7280);
+  margin: 0;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.statusBorrowed {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.statusReturned {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.statusOverdue {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.infoCards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .infoCards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.infoCard {
+  background: var(--bg-primary, #ffffff);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid var(--border-color, #e5e7eb);
+}
+
+.infoCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+}
+
+.infoCardHeader svg {
+  color: var(--color-primary, #3b82f6);
+}
+
+.infoCardHeader h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary, #1a1a2e);
+  margin: 0;
+}
+
+.infoCardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.infoLabel {
+  font-size: 14px;
+  color: var(--text-secondary, #6b7280);
+  flex-shrink: 0;
+}
+
+.infoValue {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary, #1a1a2e);
+  text-align: right;
+}
+
+/* Sidebar */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.timelineCard,
+.actionsCard {
+  background: var(--bg-primary, #ffffff);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid var(--border-color, #e5e7eb);
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary, #1a1a2e);
+  margin: 0 0 16px 0;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 12px;
+  top: 24px;
+  bottom: 24px;
+  width: 2px;
+  background: var(--border-color, #e5e7eb);
+}
+
+.timelineItem {
+  display: flex;
+  gap: 16px;
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.timelineItem:last-child {
+  padding-bottom: 0;
+}
+
+.timelineDot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 1;
+  background: var(--bg-primary, #ffffff);
+}
+
+.timelineDot svg {
+  width: 14px;
+  height: 14px;
+}
+
+.timelineActive {
+  background: var(--color-primary, #3b82f6);
+  color: #ffffff;
+}
+
+.timelineCompleted {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.timelineWarning {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.timelineContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 2px;
+}
+
+.timelineLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary, #1a1a2e);
+}
+
+.timelineDate {
+  font-size: 13px;
+  color: var(--text-secondary, #6b7280);
+}
+
+.timelineBadge {
+  display: inline-flex;
+  padding: 2px 8px;
+  background: #dbeafe;
+  color: #2563eb;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 4px;
+  width: fit-content;
+}
+
+.timelineOverdue {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.actionButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.actionButtons button {
+  width: 100%;
+}
+
+/* Dark mode */
+[data-theme="dark"] .title {
+  color: var(--text-primary-dark, #f3f4f6);
+}
+
+[data-theme="dark"] .subtitle {
+  color: var(--text-secondary-dark, #9ca3af);
+}
+
+[data-theme="dark"] .infoCard {
+  background: var(--bg-primary-dark, #1f2937);
+  border-color: var(--border-color-dark, #374151);
+}
+
+[data-theme="dark"] .infoCardHeader {
+  border-color: var(--border-color-dark, #374151);
+}
+
+[data-theme="dark"] .infoCardHeader h3 {
+  color: var(--text-primary-dark, #f3f4f6);
+}
+
+[data-theme="dark"] .infoLabel {
+  color: var(--text-secondary-dark, #9ca3af);
+}
+
+[data-theme="dark"] .infoValue {
+  color: var(--text-primary-dark, #f3f4f6);
+}
+
+[data-theme="dark"] .statusBorrowed {
+  background: rgba(217, 119, 6, 0.2);
+  color: #fbbf24;
+}
+
+[data-theme="dark"] .statusReturned {
+  background: rgba(5, 150, 105, 0.2);
+  color: #34d399;
+}
+
+[data-theme="dark"] .statusOverdue {
+  background: rgba(220, 38, 38, 0.2);
+  color: #f87171;
+}
+
+[data-theme="dark"] .timelineCard,
+[data-theme="dark"] .actionsCard {
+  background: var(--bg-primary-dark, #1f2937);
+  border-color: var(--border-color-dark, #374151);
+}
+
+[data-theme="dark"] .cardTitle {
+  color: var(--text-primary-dark, #f3f4f6);
+}
+
+[data-theme="dark"] .timeline::before {
+  background: var(--border-color-dark, #374151);
+}
+
+[data-theme="dark"] .timelineDot {
+  background: var(--bg-primary-dark, #1f2937);
+}
+
+[data-theme="dark"] .timelineLabel {
+  color: var(--text-primary-dark, #f3f4f6);
+}
+
+[data-theme="dark"] .timelineDate {
+  color: var(--text-secondary-dark, #9ca3af);
+}
+
+[data-theme="dark"] .timelineBadge {
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+}
+
+[data-theme="dark"] .timelineOverdue {
+  background: rgba(220, 38, 38, 0.2);
+  color: #f87171;
+}

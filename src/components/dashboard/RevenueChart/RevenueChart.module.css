@@ -1,0 +1,21 @@
+.chartCard {
+  height: 100%;
+}
+
+.chartContainer {
+  position: relative;
+  width: 100%;
+  height: 300px;
+}
+
+/* Dark mode adjustments */
+[data-theme="dark"] .chartContainer {
+  /* Chart handles this via CSS variables */
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .chartContainer {
+    height: 250px;
+  }
+}

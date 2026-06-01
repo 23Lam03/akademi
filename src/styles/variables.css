@@ -1,0 +1,291 @@
+/* =====================================================
+   AKADEMI DESIGN SYSTEM - CSS VARIABLES
+   Modern Education SaaS Design Tokens
+   ===================================================== */
+
+/* ---------- Color System - Primary ---------- */
+:root {
+  /* Primary Brand - Indigo */
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-primary-active: #3730A3;
+  --color-primary-light: #EEF2FF;
+  --color-primary-lighter: #F5F3FF;
+
+  /* Secondary Brand - Purple */
+  --color-secondary: #8B5CF6;
+  --color-secondary-hover: #7C3AED;
+  --color-secondary-active: #6D28D9;
+  --color-secondary-light: #F3E8FF;
+  --color-secondary-lighter: #FAF5FF;
+
+  /* Status Colors */
+  --color-success: #10B981;
+  --color-success-hover: #059669;
+  --color-success-active: #047857;
+  --color-success-light: #D1FAE5;
+  --color-success-lighter: #ECFDF5;
+
+  --color-warning: #F59E0B;
+  --color-warning-hover: #D97706;
+  --color-warning-active: #B45309;
+  --color-warning-light: #FEF3C7;
+  --color-warning-lighter: #FFFBEB;
+
+  --color-danger: #EF4444;
+  --color-danger-hover: #DC2626;
+  --color-danger-active: #B91C1C;
+  --color-danger-light: #FEE2E2;
+  --color-danger-lighter: #FEF2F2;
+
+  --color-error: #EF4444;
+  --color-error-hover: #DC2626;
+  --color-error-active: #B91C1C;
+  --color-error-light: #FEE2E2;
+  --color-error-lighter: #FEF2F2;
+
+  --color-info: #06B6D4;
+  --color-info-hover: #0891B2;
+  --color-info-active: #0E7490;
+  --color-info-light: #CFFAFE;
+  --color-info-lighter: #ECFEFF;
+
+  /* ---------- Light Mode ---------- */
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #F1F5F9;
+  --bg-card: #FFFFFF;
+  --bg-hover: #F1F5F9;
+  --bg-active: #E2E8F0;
+  --bg-overlay: rgba(0, 0, 0, 0.5);
+
+  /* ---------- Text Colors ---------- */
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-tertiary: #64748B;
+  --text-muted: #94A3B8;
+  --text-inverse: #FFFFFF;
+  --text-link: #4F46E5;
+  --text-link-hover: #4338CA;
+
+  /* ---------- Border Colors ---------- */
+  --border-color: #E2E8F0;
+  --border-color-light: #F1F5F9;
+  --border-color-medium: #CBD5E1;
+  --border-color-focus: #4F46E5;
+  --border-color-error: #EF4444;
+
+  /* ---------- Neutral Colors ---------- */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-gray-50: #F9FAFB;
+  --color-gray-100: #F3F4F6;
+  --color-gray-200: #E5E7EB;
+  --color-gray-300: #D1D5DB;
+  --color-gray-400: #9CA3AF;
+  --color-gray-500: #6B7280;
+  --color-gray-600: #4B5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1F2937;
+  --color-gray-900: #111827;
+  --color-gray-950: #030712;
+
+  /* ---------- Border Radius ---------- */
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.2);
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+
+  /* ---------- Transitions ---------- */
+  --transition-fast: 150ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 300ms ease;
+  --transition-slower: 400ms ease;
+
+  /* ---------- Spacing ---------- */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ---------- Font Family ---------- */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-mono: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+
+  /* ---------- Font Size ---------- */
+  --text-2xs: 0.625rem;   /* 10px */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  --text-4xl: 2.25rem;    /* 36px */
+  --text-5xl: 3rem;       /* 48px */
+
+  /* ---------- Font Weight ---------- */
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+
+  /* ---------- Line Height ---------- */
+  --leading-none: 1;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+
+  /* ---------- Layout ---------- */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 72px;
+  --sidebar-mobile-width: 280px;
+  --header-height: 64px;
+  --header-mobile-height: 56px;
+  --content-max-width: 1280px;
+  --container-padding: 24px;
+
+  /* ---------- Z-Index ---------- */
+  --z-base: 0;
+  --z-above: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-popover: 600;
+  --z-tooltip: 700;
+  --z-notification: 800;
+
+  /* ---------- Breakpoints (reference only, use in media queries) ---------- */
+  /* sm: 640px, md: 768px, lg: 1024px, xl: 1280px, 2xl: 1536px */
+
+  /* ---------- Opacity ---------- */
+  --opacity-0: 0;
+  --opacity-25: 0.25;
+  --opacity-50: 0.5;
+  --opacity-75: 0.75;
+  --opacity-100: 1;
+
+  /* ---------- Focus Ring ---------- */
+  --focus-ring: 0 0 0 3px rgba(79, 70, 229, 0.3);
+  --focus-ring-success: 0 0 0 3px rgba(16, 185, 129, 0.3);
+  --focus-ring-warning: 0 0 0 3px rgba(245, 158, 11, 0.3);
+  --focus-ring-danger: 0 0 0 3px rgba(239, 68, 68, 0.3);
+}
+
+/* ---------- Dark Mode Overrides ---------- */
+[data-theme="dark"] {
+  /* Primary Brand - Dark Mode - Lighter shades */
+  --color-primary: #818CF8;
+  --color-primary-hover: #6366F1;
+  --color-primary-active: #4F46E5;
+  --color-primary-light: #1E1B4B;
+  --color-primary-lighter: #1E1B4B;
+
+  /* Secondary Brand - Dark Mode */
+  --color-secondary: #A78BFA;
+  --color-secondary-hover: #8B5CF6;
+  --color-secondary-active: #7C3AED;
+  --color-secondary-light: #2E1065;
+  --color-secondary-lighter: #2E1065;
+
+  /* Status Colors - Dark Mode */
+  --color-success: #34D399;
+  --color-success-hover: #10B981;
+  --color-success-active: #059669;
+  --color-success-light: #064E3B;
+  --color-success-lighter: #022C22;
+
+  --color-warning: #FBBF24;
+  --color-warning-hover: #F59E0B;
+  --color-warning-active: #D97706;
+  --color-warning-light: #78350F;
+  --color-warning-lighter: #451A03;
+
+  --color-danger: #F87171;
+  --color-danger-hover: #EF4444;
+  --color-danger-active: #DC2626;
+  --color-danger-light: #450A0A;
+  --color-danger-lighter: #2D0000;
+
+  --color-error: #F87171;
+  --color-error-hover: #EF4444;
+  --color-error-active: #DC2626;
+  --color-error-light: #450A0A;
+  --color-error-lighter: #2D0000;
+
+  --color-info: #38BDF8;
+  --color-info-hover: #06B6D4;
+  --color-info-active: #0891B2;
+  --color-info-light: #0C4A6E;
+  --color-info-lighter: #082F49;
+
+  /* ---------- Dark Mode Background ---------- */
+  --bg-page: #0F172A;
+  --bg-surface: #1E293B;
+  --bg-secondary: #1E293B;
+  --bg-tertiary: #334155;
+  --bg-card: #1E293B;
+  --bg-hover: #334155;
+  --bg-active: #475569;
+  --bg-overlay: rgba(0, 0, 0, 0.7);
+
+  /* ---------- Dark Mode Text ---------- */
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-tertiary: #94A3B8;
+  --text-muted: #64748B;
+  --text-inverse: #0F172A;
+  --text-link: #818CF8;
+  --text-link-hover: #6366F1;
+
+  /* ---------- Dark Mode Border ---------- */
+  --border-color: #334155;
+  --border-color-light: #1E293B;
+  --border-color-medium: #475569;
+  --border-color-focus: #818CF8;
+  --border-color-error: #F87171;
+
+  /* ---------- Dark Mode Shadows ---------- */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.3);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+
+  /* ---------- Dark Mode Focus ---------- */
+  --focus-ring: 0 0 0 3px rgba(129, 140, 248, 0.35);
+  --focus-ring-success: 0 0 0 3px rgba(52, 211, 153, 0.35);
+  --focus-ring-warning: 0 0 0 3px rgba(251, 191, 36, 0.35);
+  --focus-ring-danger: 0 0 0 3px rgba(248, 113, 113, 0.35);
+}

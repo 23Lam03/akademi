@@ -1,0 +1,196 @@
+.alert {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  transition: opacity var(--transition-base), transform var(--transition-base);
+}
+
+.alert.dismissed {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+.iconWrapper {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-tight);
+  margin-bottom: var(--space-xs);
+}
+
+.message {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  word-wrap: break-word;
+}
+
+.dismissButton {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity var(--transition-fast), background-color var(--transition-fast);
+}
+
+.dismissButton:hover {
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Success Variant */
+.alertSuccess {
+  background-color: var(--color-success-light);
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+[data-theme="dark"] .alertSuccess {
+  background-color: rgba(16, 185, 129, 0.15);
+}
+
+.alertSuccess .title,
+.alertSuccess .message {
+  color: var(--color-success);
+}
+
+[data-theme="dark"] .alertSuccess .title,
+[data-theme="dark"] .alertSuccess .message {
+  color: var(--color-success);
+}
+
+[data-theme="dark"] .alertSuccess .dismissButton {
+  color: var(--color-success);
+}
+
+[data-theme="dark"] .alertSuccess .dismissButton:hover {
+  background-color: rgba(16, 185, 129, 0.2);
+}
+
+/* Warning Variant */
+.alertWarning {
+  background-color: var(--color-warning-light);
+  border-color: var(--color-warning);
+  color: var(--color-warning);
+}
+
+[data-theme="dark"] .alertWarning {
+  background-color: rgba(245, 158, 11, 0.15);
+}
+
+.alertWarning .title,
+.alertWarning .message {
+  color: var(--color-warning);
+}
+
+[data-theme="dark"] .alertWarning .title,
+[data-theme="dark"] .alertWarning .message {
+  color: var(--color-warning);
+}
+
+[data-theme="dark"] .alertWarning .dismissButton {
+  color: var(--color-warning);
+}
+
+[data-theme="dark"] .alertWarning .dismissButton:hover {
+  background-color: rgba(245, 158, 11, 0.2);
+}
+
+/* Danger Variant */
+.alertDanger {
+  background-color: var(--color-danger-light);
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+
+[data-theme="dark"] .alertDanger {
+  background-color: rgba(239, 68, 68, 0.15);
+}
+
+.alertDanger .title,
+.alertDanger .message {
+  color: var(--color-danger);
+}
+
+[data-theme="dark"] .alertDanger .title,
+[data-theme="dark"] .alertDanger .message {
+  color: var(--color-danger);
+}
+
+[data-theme="dark"] .alertDanger .dismissButton {
+  color: var(--color-danger);
+}
+
+[data-theme="dark"] .alertDanger .dismissButton:hover {
+  background-color: rgba(239, 68, 68, 0.2);
+}
+
+/* Info Variant */
+.alertInfo {
+  background-color: var(--color-info-light);
+  border-color: var(--color-info);
+  color: var(--color-info);
+}
+
+[data-theme="dark"] .alertInfo {
+  background-color: rgba(14, 165, 233, 0.15);
+}
+
+.alertInfo .title,
+.alertInfo .message {
+  color: var(--color-info);
+}
+
+[data-theme="dark"] .alertInfo .title,
+[data-theme="dark"] .alertInfo .message {
+  color: var(--color-info);
+}
+
+[data-theme="dark"] .alertInfo .dismissButton {
+  color: var(--color-info);
+}
+
+[data-theme="dark"] .alertInfo .dismissButton:hover {
+  background-color: rgba(14, 165, 233, 0.2);
+}
+
+/* Light variants for non-dark mode */
+.alertSuccess .iconWrapper,
+.alertWarning .iconWrapper,
+.alertDanger .iconWrapper,
+.alertInfo .iconWrapper {
+  color: inherit;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .alert {
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .dismissButton {
+    width: 20px;
+    height: 20px;
+  }
+}

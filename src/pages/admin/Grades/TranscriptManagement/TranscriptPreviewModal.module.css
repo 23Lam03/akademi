@@ -1,0 +1,314 @@
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.transcriptPreview {
+  background: white;
+  padding: 32px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+[data-theme="dark"] .transcriptPreview {
+  background: var(--color-gray-800);
+  color: var(--text-primary);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #333;
+}
+
+[data-theme="dark"] .header {
+  border-bottom-color: var(--color-gray-600);
+}
+
+.schoolInfo {
+  text-align: left;
+}
+
+.schoolName {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  text-transform: uppercase;
+}
+
+.schoolAddress {
+  font-size: 12px;
+  margin: 0;
+  color: #666;
+}
+
+[data-theme="dark"] .schoolAddress {
+  color: var(--text-secondary);
+}
+
+.transcriptInfo {
+  text-align: right;
+}
+
+.transcriptTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  text-transform: uppercase;
+  color: #1a56db;
+}
+
+[data-theme="dark"] .transcriptTitle {
+  color: var(--color-primary);
+}
+
+.transcriptNumber {
+  font-size: 14px;
+  margin: 0 0 8px 0;
+  font-weight: 500;
+}
+
+.studentInfo {
+  background: #f9fafb;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+[data-theme="dark"] .studentInfo {
+  background: var(--color-gray-700);
+}
+
+.infoRow {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 8px;
+}
+
+.infoRow:last-child {
+  margin-bottom: 0;
+}
+
+.infoItem {
+  flex: 1;
+  display: flex;
+  gap: 8px;
+}
+
+.label {
+  font-weight: 500;
+  color: #666;
+  min-width: 100px;
+}
+
+[data-theme="dark"] .label {
+  color: var(--text-secondary);
+}
+
+.value {
+  font-weight: 600;
+}
+
+.semestersSection {
+  margin-bottom: 24px;
+}
+
+.semesterBlock {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+[data-theme="dark"] .semesterBlock {
+  background: var(--color-gray-700);
+}
+
+.semesterTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #1a56db;
+}
+
+[data-theme="dark"] .semesterTitle {
+  color: var(--color-primary);
+}
+
+.semesterGpa {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #666;
+}
+
+[data-theme="dark"] .semesterGpa {
+  color: var(--text-secondary);
+}
+
+.gradesTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.gradesTable th {
+  background: #e5e7eb;
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid #d1d5db;
+}
+
+[data-theme="dark"] .gradesTable th {
+  background: var(--color-gray-600);
+  border-bottom-color: var(--color-gray-500);
+}
+
+.gradesTable td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+[data-theme="dark"] .gradesTable td {
+  border-bottom-color: var(--color-gray-600);
+}
+
+.grade {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.gradeA {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.gradeB {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.gradeC {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.gradeD {
+  background: #fed7aa;
+  color: #9a3412;
+}
+
+.gradeF {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+[data-theme="dark"] .gradeA {
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+}
+
+[data-theme="dark"] .gradeB {
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+}
+
+[data-theme="dark"] .gradeC {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fbbf24;
+}
+
+[data-theme="dark"] .gradeD {
+  background: rgba(249, 115, 22, 0.2);
+  color: #fb923c;
+}
+
+[data-theme="dark"] .gradeF {
+  background: rgba(239, 68, 68, 0.2);
+  color: #f87171;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-top: 24px;
+  border-top: 1px solid #e5e7eb;
+}
+
+[data-theme="dark"] .footer {
+  border-top-color: var(--color-gray-600);
+}
+
+.signature {
+  text-align: center;
+}
+
+.signatureTitle {
+  font-size: 12px;
+  color: #666;
+  margin: 0 0 4px 0;
+}
+
+[data-theme="dark"] .signatureTitle {
+  color: var(--text-secondary);
+}
+
+.signatureName {
+  font-weight: 600;
+  margin: 0;
+  min-height: 40px;
+}
+
+.summary {
+  text-align: right;
+}
+
+.summaryItem {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.summaryItem span {
+  color: #666;
+}
+
+[data-theme="dark"] .summaryItem span {
+  color: var(--text-secondary);
+}
+
+.summaryItem strong {
+  margin-left: 8px;
+  color: #1a56db;
+}
+
+[data-theme="dark"] .summaryItem strong {
+  color: var(--color-primary);
+}
+
+@media print {
+  .modalFooter {
+    display: none;
+  }
+
+  .transcriptPreview {
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .semesterBlock {
+    page-break-inside: avoid;
+  }
+
+  .header {
+    border-bottom-width: 1px;
+  }
+}

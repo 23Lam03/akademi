@@ -1,0 +1,233 @@
+.tuition {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.balanceSection {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-4);
+}
+
+.balanceCard {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: var(--text-inverse);
+}
+
+.balanceContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.balanceInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.balanceLabel {
+  font-size: var(--text-sm);
+  opacity: 0.9;
+}
+
+.balanceAmount {
+  font-size: 42px;
+  font-weight: var(--font-bold);
+  line-height: 1.2;
+}
+
+.balanceMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-2);
+}
+
+.dueDate {
+  font-size: var(--text-sm);
+  opacity: 0.9;
+}
+
+.balanceActions {
+  display: flex;
+  align-items: center;
+}
+
+.summaryCard {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.summaryGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.summaryItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.summaryItem:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.summaryValue {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+}
+
+.summaryLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.historyCard {
+  overflow: hidden;
+}
+
+.filterRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.filterLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.select {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  background-color: var(--text-inverse);
+  color: var(--text-primary);
+  cursor: pointer;
+  min-width: 180px;
+}
+
+.select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px var(--color-primary-light);
+}
+
+.historyTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.historyTable th,
+.historyTable td {
+  padding: var(--space-4);
+  text-align: left;
+  border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.historyTable th {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-secondary);
+  background-color: var(--bg-surface);
+}
+
+.historyTable tbody tr:hover {
+  background-color: var(--bg-surface);
+}
+
+.monthCell {
+  font-weight: var(--font-medium);
+}
+
+.amountCell {
+  font-weight: var(--font-semibold);
+  color: var(--color-primary);
+}
+
+.infoCard {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.infoContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.infoRow:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.infoLabel {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.infoValue {
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+@media (max-width: 992px) {
+  .balanceSection {
+    grid-template-columns: 1fr;
+  }
+
+  .balanceContent {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+
+  .balanceAmount {
+    font-size: 36px;
+  }
+
+  .balanceActions {
+    width: 100%;
+  }
+
+  .balanceActions button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .historyTable {
+    font-size: var(--text-sm);
+  }
+
+  .historyTable th,
+  .historyTable td {
+    padding: var(--space-2);
+  }
+
+  .filterRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .select {
+    width: 100%;
+  }
+}

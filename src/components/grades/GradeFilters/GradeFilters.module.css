@@ -1,0 +1,77 @@
+.container {
+  width: 100%;
+}
+
+.filtersRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 8px;
+}
+
+[data-theme="dark"] .filtersRow {
+  background: var(--card-bg, #1f2937);
+  border-color: var(--border-color, #374151);
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--bg-secondary, #f9fafb);
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 6px;
+  min-width: 280px;
+  flex: 1;
+  max-width: 400px;
+}
+
+[data-theme="dark"] .searchBox {
+  background: var(--bg-secondary, #374151);
+  border-color: var(--border-color, #4b5563);
+}
+
+.searchBox svg {
+  color: var(--text-secondary, #6b7280);
+  flex-shrink: 0;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  color: var(--text-primary, #111827);
+}
+
+[data-theme="dark"] .searchInput {
+  color: var(--text-primary, #f9fafb);
+}
+
+.searchInput::placeholder {
+  color: var(--text-secondary, #9ca3af);
+}
+
+@media (max-width: 1024px) {
+  .filtersRow {
+    gap: 10px;
+  }
+
+  .searchBox {
+    min-width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .filtersRow {
+    padding: 12px;
+    gap: 8px;
+  }
+}

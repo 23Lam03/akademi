@@ -1,0 +1,227 @@
+.container {
+  padding: 12px 16px;
+  border-top: 1px solid var(--border-color, #e5e7eb);
+  background: var(--card-bg, #ffffff);
+}
+
+[data-theme="dark"] .container {
+  border-top-color: var(--border-color, #374151);
+  background: var(--bg-secondary, #1f2937);
+}
+
+.focused {
+  background: var(--bg-secondary, #f9fafb);
+}
+
+[data-theme="dark"] .focused {
+  background: var(--bg-tertiary, #374151);
+}
+
+.attachmentPreview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.attachmentItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--bg-secondary, #f3f4f6);
+  font-size: 13px;
+}
+
+[data-theme="dark"] .attachmentItem {
+  background: var(--bg-tertiary, #374151);
+}
+
+.attachmentName {
+  color: var(--text-primary, #111827);
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-theme="dark"] .attachmentName {
+  color: var(--text-primary, #f9fafb);
+}
+
+.attachmentSize {
+  color: var(--text-secondary, #6b7280);
+  font-size: 12px;
+}
+
+[data-theme="dark"] .attachmentSize {
+  color: var(--text-secondary, #9ca3af);
+}
+
+.removeAttachment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-secondary, #6b7280);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.removeAttachment:hover {
+  background: var(--color-danger-light, #fef2f2);
+  color: var(--color-danger, #ef4444);
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.fileInput {
+  display: none;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-secondary, #6b7280);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+}
+
+.actionBtn:hover {
+  background: var(--hover-bg, #f3f4f6);
+  color: var(--text-primary, #111827);
+}
+
+[data-theme="dark"] .actionBtn:hover {
+  background: var(--hover-bg, #374151);
+  color: var(--text-primary, #f9fafb);
+}
+
+.textarea {
+  flex: 1;
+  min-height: 40px;
+  max-height: 150px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 20px;
+  font-size: 14px;
+  font-family: inherit;
+  background: var(--bg-secondary, #f9fafb);
+  color: var(--text-primary, #111827);
+  resize: none;
+  line-height: 1.4;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+[data-theme="dark"] .textarea {
+  border-color: var(--border-color, #374151);
+  background: var(--bg-tertiary, #374151);
+  color: var(--text-primary, #f9fafb);
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--primary-color, #4f46e5);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+[data-theme="dark"] .textarea:focus {
+  border-color: var(--primary-color, #4f46e5);
+}
+
+.textarea::placeholder {
+  color: var(--text-secondary, #6b7280);
+}
+
+[data-theme="dark"] .textarea::placeholder {
+  color: var(--text-secondary, #9ca3af);
+}
+
+.sendBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: var(--bg-secondary, #f3f4f6);
+  color: var(--text-secondary, #6b7280);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .sendBtn {
+  background: var(--bg-tertiary, #374151);
+  color: var(--text-secondary, #9ca3af);
+}
+
+.sendBtn.active {
+  background: var(--primary-color, #4f46e5);
+  color: #ffffff;
+}
+
+.sendBtn.active:hover {
+  background: #4338ca;
+}
+
+.sendBtn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.hint {
+  margin-top: 8px;
+  text-align: center;
+}
+
+.hint span {
+  font-size: 12px;
+  color: var(--text-secondary, #6b7280);
+}
+
+[data-theme="dark"] .hint span {
+  color: var(--text-secondary, #9ca3af);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px 12px;
+  }
+
+  .attachmentPreview {
+    margin-bottom: 8px;
+  }
+
+  .actionBtn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .sendBtn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hint {
+    display: none;
+  }
+}

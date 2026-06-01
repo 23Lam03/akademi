@@ -1,0 +1,132 @@
+.switch {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.switchDisabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.track {
+  position: relative;
+  background-color: var(--color-gray-300);
+  border-radius: var(--border-radius-full);
+  transition: background-color var(--transition-base);
+  flex-shrink: 0;
+}
+
+.trackChecked {
+  background-color: var(--color-primary);
+}
+
+.track:focus-within {
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+[data-theme="dark"] .track:focus-within {
+  box-shadow: 0 0 0 3px var(--color-primary-dark);
+}
+
+.thumb {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: var(--color-white);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), background-color var(--transition-base);
+}
+
+/* Small size */
+.switchSm .track {
+  width: 28px;
+  height: 16px;
+}
+
+.switchSm .thumb {
+  width: 12px;
+  height: 12px;
+  left: 2px;
+}
+
+.switchSm .input:checked ~ .track .thumb {
+  transform: translate(12px, -50%);
+}
+
+/* Medium size */
+.switchMd .track {
+  width: 36px;
+  height: 20px;
+}
+
+.switchMd .thumb {
+  width: 16px;
+  height: 16px;
+  left: 2px;
+}
+
+.switchMd .input:checked ~ .track .thumb {
+  transform: translate(16px, -50%);
+}
+
+/* Large size */
+.switchLg .track {
+  width: 44px;
+  height: 24px;
+}
+
+.switchLg .thumb {
+  width: 20px;
+  height: 20px;
+  left: 2px;
+}
+
+.switchLg .input:checked ~ .track .thumb {
+  transform: translate(20px, -50%);
+}
+
+/* Label styles */
+.label {
+  margin-left: var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+  user-select: none;
+  transition: color var(--transition-fast);
+}
+
+.switchDisabled .label {
+  color: var(--text-muted);
+}
+
+/* Hover states */
+.switch:not(.switchDisabled):hover .track {
+  background-color: var(--color-gray-400);
+}
+
+.switch:not(.switchDisabled):hover .trackChecked {
+  background-color: var(--color-primary-hover);
+}
+
+/* Focus visible */
+.input:focus-visible + .track {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Container for switch and label */
+.switchWrapper {
+  display: inline-flex;
+  align-items: center;
+}

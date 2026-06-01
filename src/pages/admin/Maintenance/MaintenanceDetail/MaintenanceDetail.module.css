@@ -1,0 +1,2 @@
+.page { padding: var(--spacing-xl); }
+.title { font-size: var(--font-size-2xl); font-weight: var(--font-weight-bold); color: var(--text-primary); margin: 0 0 var(--spacing-lg); }
